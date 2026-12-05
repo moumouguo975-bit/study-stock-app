@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 06:07 (北京时间)",
+  "updatedAt": "2026-12-05 16:16 (北京时间)",
   "globalNews": [],
   "indices": [
     {
@@ -498,7 +498,7 @@
       "open": 7351.69,
       "high": 7372.14,
       "low": 7269.2,
-      "volume": 3153024000,
+      "volume": 4973020000,
       "change": -108.91,
       "changePct": -1.47,
       "history": [
@@ -556,7 +556,7 @@
       "open": 24379.66,
       "high": 24531.22,
       "low": 24063.13,
-      "volume": 7637152000,
+      "volume": 8907170000,
       "change": -586.24,
       "changePct": -2.37,
       "history": [
@@ -614,7 +614,7 @@
       "open": 51143.43,
       "high": 51372.54,
       "low": 50641.45,
-      "volume": 639694443,
+      "volume": 639690000,
       "change": -396.08,
       "changePct": -0.77,
       "history": [
@@ -668,12 +668,12 @@
       "symbol": "^RUT",
       "name": "罗素2000",
       "region": "美股",
-      "price": 2772.9,
+      "price": 2772.91,
       "open": 2780.63,
       "high": 2791.6,
       "low": 2766.57,
-      "volume": 0,
-      "change": -5.8,
+      "volume": 4973020000,
+      "change": -5.79,
       "changePct": -0.21,
       "history": [
         2729.89,
@@ -696,7 +696,7 @@
         2766.06,
         2781.24,
         2778.7,
-        2772.9
+        2772.91
       ],
       "dates": [
         "2026-11-05",
@@ -726,13 +726,13 @@
       "symbol": "^N225",
       "name": "日经225",
       "region": "欧亚",
-      "price": 61609.9,
-      "open": 60832.9,
-      "high": 61773.01,
-      "low": 60704.12,
-      "volume": 200500000,
-      "change": 977.17,
-      "changePct": 1.61,
+      "price": 59944.73,
+      "open": 61662.66,
+      "high": 62157.84,
+      "low": 59748.54,
+      "volume": 243300000,
+      "change": -1665.17,
+      "changePct": -2.7,
       "history": [
         62188.63,
         61077.9,
@@ -754,7 +754,8 @@
         60070.75,
         60355.85,
         60632.73,
-        61609.9
+        61609.9,
+        59944.73
       ],
       "dates": [
         "2026-11-04",
@@ -777,22 +778,22 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ]
     },
     {
       "symbol": "^KS11",
       "name": "韩国KOSPI",
       "region": "欧亚",
-      "price": 5518.27,
-      "open": 5355.54,
-      "high": 5548.02,
-      "low": 5351.82,
-      "volume": 280400,
-      "change": 169.41,
-      "changePct": 3.17,
+      "price": 5241.55,
+      "open": 5619.51,
+      "high": 5682.55,
+      "low": 5226.87,
+      "volume": 261700,
+      "change": -276.72,
+      "changePct": -5.01,
       "history": [
-        5683.8,
         5383.8,
         5059.69,
         5018.85,
@@ -813,10 +814,10 @@
         5221.17,
         5284.58,
         5348.86,
-        5518.27
+        5518.27,
+        5241.55
       ],
       "dates": [
-        "2026-11-04",
         "2026-11-05",
         "2026-11-06",
         "2026-11-09",
@@ -837,7 +838,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ]
     },
     {
@@ -848,7 +850,7 @@
       "open": 25721.39,
       "high": 25996.25,
       "low": 25683.29,
-      "volume": 0,
+      "volume": 50264900,
       "change": 104.37,
       "changePct": 0.4,
       "history": [
@@ -904,12 +906,12 @@
       "symbol": "^FTSE",
       "name": "英国富时100",
       "region": "欧亚",
-      "price": 10976.26,
-      "open": 10927.38,
-      "high": 11021.58,
-      "low": 10914.08,
-      "volume": 0,
-      "change": 49.76,
+      "price": 10976.3,
+      "open": 10927.4,
+      "high": 11021.6,
+      "low": 10914.1,
+      "volume": 611093400,
+      "change": 49.8,
       "changePct": 0.46,
       "history": [
         10782.7,
@@ -933,7 +935,7 @@
         10785.4,
         10924.1,
         10926.5,
-        10976.26
+        10976.3
       ],
       "dates": [
         "2026-11-05",
@@ -968,7 +970,7 @@
       "open": 8376.52,
       "high": 8402.94,
       "low": 8344.61,
-      "volume": 0,
+      "volume": 55866900,
       "change": -18.19,
       "changePct": -0.22,
       "history": [
@@ -1024,13 +1026,13 @@
       "symbol": "^BSESN",
       "name": "印度SENSEX",
       "region": "欧亚",
-      "price": 83367.37,
-      "open": 84133.8,
-      "high": 84176.95,
-      "low": 83001.21,
-      "volume": 22200,
-      "change": -263.32,
-      "changePct": -0.31,
+      "price": 83796.94,
+      "open": 83683.07,
+      "high": 84178.36,
+      "low": 82962.25,
+      "volume": 10200,
+      "change": 429.57,
+      "changePct": 0.52,
       "history": [
         77301.4,
         79310.01,
@@ -1051,7 +1053,8 @@
         85021.02,
         84483.08,
         83630.69,
-        83367.37
+        83367.37,
+        83796.94
       ],
       "dates": [
         "2026-11-04",
@@ -1073,7 +1076,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ]
     }
   ],
@@ -1138,13 +1142,19 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 贵州茅台股价突破1500元/股 - 证券之星\n• 沪指跌1.24%，创指跌4.48%：食品饮料板块走强，两市成交2万亿元 - ThePaper.cn\n• 白酒板块集体反弹，贵州茅台收复1500元创近10个月新高 - Moomoo",
+      "summary": "• 贵州茅台股价突破1500元/股 - 证券之星\n• 上海荣顺：时隔多月，“股王”站上1500元 - 财富号\n• 沪指跌1.24%，创指跌4.48%：食品饮料板块走强，两市成交2万亿元 - ThePaper.cn",
       "news": [
         {
           "title": "贵州茅台股价突破1500元/股 - 证券之星",
           "source": "证券之星",
           "time": "Fri, 04 Dec 2026 02:33",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15Q2dUaUVmQWRVZXh6V0RVRVJfZGF2WXdSbWN4aEQxRGZDNFhoNDJJbU96Qjktc29PQ1NrS3I3M1lXbmlORDc4MEhMdDR5bUppY3dsZlhpYm84TG1aNDdhYg?oc=5"
+        },
+        {
+          "title": "上海荣顺：时隔多月，“股王”站上1500元 - 财富号",
+          "source": "财富号",
+          "time": "Fri, 04 Dec 2026 06:03",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGdU9kNzRIYTJyWlo2eWZGU3NTTVlwNXdtVjZRTmRXRGthNFNLRlNtcjJaemxzMVpvWC1TTTZqU1BnZWExand2RnlxeGNRMmtiX0tGN1kxTzYtWFZDRnNCWndYblVCUWZfZ2pB?oc=5"
         },
         {
           "title": "沪指跌1.24%，创指跌4.48%：食品饮料板块走强，两市成交2万亿元 - ThePaper.cn",
@@ -1169,12 +1179,6 @@
           "source": "证券之星",
           "time": "Thu, 03 Dec 2026 22:47",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BS2JTWDlxWTB2SGNiRzJmYTlYWjNyOUp2UDk0M0RYWUVOUHdJWk1xSnNhX2JBWGdpNEhOdF93TUZEM0VMSmFWVlFtaTF3bGlZWUdzVGl3VG1SZGpLbXhTMWpB?oc=5"
-        },
-        {
-          "title": "12月1日A50ETF银华基金份额减少400万份，重仓股贵州茅台、宁德时代、中际旭创_基金提醒_雷达 - 证券之星",
-          "source": "证券之星",
-          "time": "Tue, 01 Dec 2026 22:40",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93UklveE9qbVNYbWpyb0kwbXlPdWZWWHIzajlmNms1WTN2Wkp0VXZRaG1xQkxDbW1EMGpmVTRBUUppa1htVVdGdFF0eHFrVWJfZHhvVmxkekp1TUkzczdJZ1hB?oc=5"
         }
       ]
     },
@@ -1238,7 +1242,7 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 股票行情快报：宁德时代（300750）12月4日主力资金净卖出3.28亿元_主力研究 - 证券之星\n• 已回购约68亿元，将注销！300750，再度出手 - 新浪财经\n• 宁德时代（300750.SZ）脱水研报：股价较年内高点腰斩，国内动力电池月份额连续下滑，锂电龙头价值重估 - 雷达财经",
+      "summary": "• 股票行情快报：宁德时代（300750）12月4日主力资金净卖出3.28亿元_主力研究 - 证券之星\n• 已回购约68亿元，将注销！300750，再度出手 - 新浪财经\n• 12月才两天已花近7亿元！宁德时代9月来累计投入68亿元回购 - 新浪财经",
       "news": [
         {
           "title": "股票行情快报：宁德时代（300750）12月4日主力资金净卖出3.28亿元_主力研究 - 证券之星",
@@ -1251,12 +1255,6 @@
           "source": "新浪财经",
           "time": "Wed, 02 Dec 2026 12:48",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1M2U3Nm82emNuQmZVM0FrNzVqTUo5aWV0NWlfVzZUMGpFT3h3WE9TbVRNNnowYkFyZm5iTGJXdUJCSWFGWVhhWXVTU0xOdlBqdm00eGdqRDc2Wk4zblFvZk9wTWFhcHJsVjVtY0pNazhIeXVLWEE?oc=5"
-        },
-        {
-          "title": "宁德时代（300750.SZ）脱水研报：股价较年内高点腰斩，国内动力电池月份额连续下滑，锂电龙头价值重估 - 雷达财经",
-          "source": "雷达财经",
-          "time": "Wed, 02 Dec 2026 01:57",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pZUR6M00xdXpsZHVrbkVlMTVsZXk5aU9NcnBZQ1dnWmhjVzZyXy1XRHhkdFNkQmlEeWdnUTg0eTdmX3pNX1IwT3ZxVGY5bG8?oc=5"
         },
         {
           "title": "12月才两天已花近7亿元！宁德时代9月来累计投入68亿元回购 - 新浪财经",
@@ -1275,6 +1273,12 @@
           "source": "证券之星",
           "time": "Wed, 02 Dec 2026 12:01",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tMnJTQTVCVDR2NzFRTWJiTG1TTjVkNnNhOEVrYm9ZaWVRbERZY0RDYzByWmUybUFJeWNiVXVYYUVwZ1YwQTF3NzFrM0VpLXc3RmJ4U2toQzVBcVV0R3RtWQ?oc=5"
+        },
+        {
+          "title": "宁德时代公布国际专利申请：“一种电池单体、电池装置和用电装置”_公司新闻 - 证券之星",
+          "source": "证券之星",
+          "time": "Wed, 02 Dec 2026 17:30",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ERWE1d3Y0ZlVYVGltSmVXY2I2UXJja0hOMTVxWFU2WU9FMnVoVmdHeEdtN3JXdWhFSGFtWXotbFczYVpvbFozTkEyTnA4QlpIS3NDY0VTdmlmNVdfcnlBcmJR?oc=5"
         }
       ]
     },
@@ -1287,7 +1291,7 @@
       "open": 73.2,
       "high": 73.93,
       "low": 72.02,
-      "volume": 34075815,
+      "volume": 340758,
       "change": -1.37,
       "changePct": -1.86,
       "history": [
@@ -1338,43 +1342,31 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 巴菲特离世：公开买入过两只中国股票，比亚迪17年涨约3890%，是最成功投资之一 - Sohu\n• 巴菲特离世：公开买入过两只中国股票，比亚迪17年涨约3890%，是最成功投资之一 - 凤凰网\n• 别人出海它回国：比亚迪皮卡走了一条反着的路 - 新浪财经",
+      "summary": "• 比亚迪公布国际专利申请：“动力总成及车辆” - 财富号\n• 中石油卖得早，比亚迪拿得久：巴菲特“相反”操作背后是什么逻辑 - 新浪财经\n• 别人出海它回国：比亚迪皮卡走了一条反着的路 - 新浪财经",
       "news": [
         {
-          "title": "巴菲特离世：公开买入过两只中国股票，比亚迪17年涨约3890%，是最成功投资之一 - Sohu",
-          "source": "Sohu",
-          "time": "Wed, 02 Dec 2026 03:44",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2QwLS1RQ2V0TnRMYkRlcmxlczNCd3lMY3ZXX1VmdVZxYlctbThwb0ZoVEptdVhrQV9ZcU5hQ3JGclBCb2Y5d1N0WEdBYndsZjRRRlFjdXRqbU5KY3BlQVBGOEZ1MWxuNUZJenhUN1JlajlfWmxBTW9VbnRiRy1XR2ZFVnhOSm55Y0lnU0VSeXpaOHV5V1dsTy1HMklBeG9f?oc=5"
+          "title": "比亚迪公布国际专利申请：“动力总成及车辆” - 财富号",
+          "source": "财富号",
+          "time": "Fri, 04 Dec 2026 18:11",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBMmJwQlJyY29aSG9Jc1EwSXIxYmo5UDlMU2pYX1I1X2dkNjExWk5hTHNLN1kxUWdqMGdqcUEzMk5NRTdDV290dnpMRXZuelhjalZndThyRF9aTjRJNklISzEzc092OEY0WlVN?oc=5"
         },
         {
-          "title": "巴菲特离世：公开买入过两只中国股票，比亚迪17年涨约3890%，是最成功投资之一 - 凤凰网",
-          "source": "凤凰网",
-          "time": "Wed, 02 Dec 2026 03:44",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBra0gtd1VOc180Q1o3cVQxZVd5bHgyVzYwOTQtaFgyLTdiYm5ZOC1MNU5VYlFlTC1IcnI4Ml9MbFJ4OTRsZEZDNmZTLVg?oc=5"
+          "title": "中石油卖得早，比亚迪拿得久：巴菲特“相反”操作背后是什么逻辑 - 新浪财经",
+          "source": "新浪财经",
+          "time": "Wed, 02 Dec 2026 09:03",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tWWdFUzNyM01LZEF6eFlLSlhqSVN6Y2wzTE5rNXZuWXJtTnF6bW1seHdDUncxWTFBalFITWhUNjNMeXVLODFBMGloNFJiLTM1MVpKTUxIbFVPcUhDN3JoQ2lMR1JqOGRWMl9PRkdFTQ?oc=5"
         },
         {
           "title": "别人出海它回国：比亚迪皮卡走了一条反着的路 - 新浪财经",
           "source": "新浪财经",
-          "time": "Thu, 03 Dec 2026 12:02",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tNE4xUWJBaXUybVg4U204dlNoYi1uQUVwbktOOHBVcDc3Ui13ZGJSQlVBU19Ia1VNV18zbjZFOUh6eTQxTGNiQVhiLVVlRDRUSlVVRWVwanYzdENlOWNqX2NIbnpweGVzTFNQc1pwdkhqLS14cWlzMA?oc=5"
+          "time": "Thu, 03 Dec 2026 12:03",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tUWEzd0wzdDZ1akdJT09pWUZFTEhWd2RjN1Fvd0pRUk1PcEYwSUZUaWNINXd2NmVGdG00VjFJRVo5MUZuclQtd2VCUVNYUC1YaFI5cVRaSDM2T0ZjSGxBR210c2NUNXJQM1NPNkxOM2ZhYUh6akw3YTk2a2U?oc=5"
         },
         {
-          "title": "时速120公里L3牌照到手，比亚迪先亮的是哪三张牌？ - 新浪财经",
-          "source": "新浪财经",
-          "time": "Fri, 04 Dec 2026 03:49",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTm5CR20yMmw1SnlzZjZfYlFreXVLVzNIVHcxMFFjbUxkVG92R1dtZjMtUDVQUTJGT1JmUDhnMUJKN3ZtVnNMZFg2VHZnTTJmaExhT25RUDZfdWV1WnNEVVNfVEdFT0dVVmg4NV9n?oc=5"
-        },
-        {
-          "title": "中石油卖得早，比亚迪拿得久：巴菲特“相反”操作背后是什么逻辑 - 凤凰网",
-          "source": "凤凰网",
-          "time": "Wed, 02 Dec 2026 09:04",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmODB0TUJQUmlaaEhuZUV4ZVNKSmd3NzZtajh4UXc5MUNqSXpBUjl1NUZLMGlMNGJmYTljUHJZTXV3eXoyLUR3dEozX00?oc=5"
-        },
-        {
-          "title": "比亚迪公布国际专利申请：“冰箱及车辆” - 新浪财经",
-          "source": "新浪财经",
-          "time": "Fri, 04 Dec 2026 18:11",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkRVpNenJJUGdlWjljRlgzeENuWE5ub3FyY0FnZVBFQnpPMVFXSnBnbWRfem8xSnZHZVpRTklfSXA3UFRnc3ljWmJ3b0V6VVVYS1h1ZnhNeDVSMzVpUkk5VVIwRVlSZzVGbWdqMGx3?oc=5"
+          "title": "两笔投资，巴菲特给中国资本市场留下哪些启示？ - 新浪财经_金融信息服务商",
+          "source": "新浪财经_金融信息服务商",
+          "time": "Wed, 02 Dec 2026 08:36",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13dWd3OXplMXM2OXlSd0d0MHhDMjRkUWI1LWFxYUpKZGcxX0lReF9scUlsb0JOamMxRGlHZ05YaTNSWlY2Y0hJTm4td3Z3X1ptb3hoaUx4Y0Q4bE91UXpDVy1KVDNwbFhpMEluX3l3?oc=5"
         }
       ]
     },
@@ -1438,7 +1430,7 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 中芯国际(688981)讨论区- 股票评论- 股吧交流社区 - Moomoo\n• 中芯国际（688981）12月1日主力资金净卖出6.70亿元_主力研究 - 证券之星\n• 12月2日复盘：科技股有所回暖，个股表现分化 - 财富号",
+      "summary": "• 中芯国际(688981)讨论区- 股票评论- 股吧交流社区 - Moomoo\n• 12月3日科创板融资净买入排行榜：华特气体融资净买入居首_每日综合_数据解析 - 证券之星\n• 12月2日复盘：科技股有所回暖，个股表现分化 - 财富号",
       "news": [
         {
           "title": "中芯国际(688981)讨论区- 股票评论- 股吧交流社区 - Moomoo",
@@ -1447,10 +1439,10 @@
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfVjVad01sdzJ3MEhxTDE0dUdqdGx0bS1hUmx6bXoydzhQYjZLT2pYY1diQW04WFRPR2lqWHFOSGlYZDdUX0FtcXUxdWRLSDVfNkE4MGhwR1pOVDg0WW8zYW9Qaw?oc=5"
         },
         {
-          "title": "中芯国际（688981）12月1日主力资金净卖出6.70亿元_主力研究 - 证券之星",
+          "title": "12月3日科创板融资净买入排行榜：华特气体融资净买入居首_每日综合_数据解析 - 证券之星",
           "source": "证券之星",
-          "time": "Wed, 02 Dec 2026 00:31",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91Z1EydGcyMTR6Q25raG0wa25SQ04tQ0FtZGJYcExYR3Zhel9jQ3JBWmwtVDJ2M2haT3htWVFGQ2xfS0U1WGJaM2RuNnNJQzJ2QVhkT0N1SGdLSERqc2o1Ug?oc=5"
+          "time": "Fri, 04 Dec 2026 00:51",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zaGEzX0ZPX2t0S0hjRHhwc25tRWFtMjhfc3dpV1FMaHl5TVdWd3R6VEZSek1xY0owaHVJdkRlbDljWGhXUkExeGp0eEZEdzdHVFZsUWhCR2RTeGpUcmRwTXBB?oc=5"
         },
         {
           "title": "12月2日复盘：科技股有所回暖，个股表现分化 - 财富号",
@@ -1459,10 +1451,10 @@
           "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZV9BTUxhVHUxNVVHd0o1UC1rN191N1RCcm5UNTZRdV9rSzloWUNqZDBmR0dkR3VZWmtzbWRkV1N4Ulk2THZhVjBJSE5KTi1SenBKeHRMejFCRy13NldxTFowRS13UDQ5RWM1WWtPS0pnV2kzSUVsTXFFWUNqc2R1YzA3MVhFWUp1WDBNUWdzYUdJVlE3amUxMXVMRVR5Q2RiNGhFZHg2YUZ2cEM1RjZvQzJrai1qdllhVF9FenJRV3M4U0o2MEwzN1FYakw2QzBoNFNVSHdrbXFwRVhXanJyVm91TnQ0a3FxMG1kNjdHRG5PRmFqcG80dDY2TF9lelE?oc=5"
         },
         {
-          "title": "中芯国际(688981.SH)：截至2026年第三季度末，公司的月产能约为112万片(折合8英寸标准逻辑) - 富途牛牛",
-          "source": "富途牛牛",
-          "time": "Fri, 04 Dec 2026 14:33",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHpZblZtRGFzZWU5bnN3dm0xWmt0QzZyc1d0d28tOUZjNVRHb1hDX3pjMEZYLTdhWnRXWU1wenV6YzJ0MVZsNDhxVVFCWm83dXJUb3ZLb09ObXFPdnN0RXVyUHVZQlRoRUxpWjFBUUlxY2VJbnU2SHRrOW14T3FrOTg2VFJ1azZr?oc=5"
+          "title": "《沪深》A股三大指数全日跌1.2%至4.5% 内银股靠稳白酒股造好财经新闻Financial News - AAstocks",
+          "source": "AAstocks",
+          "time": "Fri, 04 Dec 2026 07:46",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMXdVd01uZVRaUDRYMGhVZC1wM0pwV0gxazBBSU1UOHV6ZlZxV2lkVVQyY0R4V2hQWDdHdHNUR3Q1bFUyTTdabGJDaW9UTktLbkVUZUJYVzQ5WmduQTN1QkNISmlkS2lyMm02aEI0YU5jcTI2YXRDTm1YaTc3UWVjM3dBN05Ddw?oc=5"
         },
         {
           "title": "财闻观股｜华为昇腾概念分化 - https://www.caiwennews.com/",
@@ -1471,10 +1463,10 @@
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VNGZBTTFxU1BIcndGVkFtMVdlaVNKRTNKeDc0aHdHNzAxaTdkdGF0VlczcHFzeHl2ZW9uRnB6ZlpaSGd3RTJ1aXYwdzQyNVVObVpUWXg1eXdyZ010?oc=5"
         },
         {
-          "title": "12月3日科创板融资净买入排行榜：华特气体融资净买入居首_每日综合_数据解析 - 证券之星",
+          "title": "科创板百元股达82只，寒武纪股价最高 - 证券之星",
           "source": "证券之星",
-          "time": "Fri, 04 Dec 2026 00:51",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zaGEzX0ZPX2t0S0hjRHhwc25tRWFtMjhfc3dpV1FMaHl5TVdWd3R6VEZSek1xY0owaHVJdkRlbDljWGhXUkExeGp0eEZEdzdHVFZsUWhCR2RTeGpUcmRwTXBB?oc=5"
+          "time": "Thu, 03 Dec 2026 09:14",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52M203MW5lVTJac3NuMFBCRi1wRnBEYzZmVllZVk55azAybzlmYVlZS1AzMFdydW1wdUxUNExhOUVPcnFhS2VSdzN0N19aSGFaZ2VBdFRRVjdTcC1LQ1JfSQ?oc=5"
         }
       ]
     },
@@ -1487,7 +1479,7 @@
       "open": 1045.0,
       "high": 1060.0,
       "low": 1009.01,
-      "volume": 11686817,
+      "volume": 116868,
       "change": -24.91,
       "changePct": -2.4,
       "history": [
@@ -1538,7 +1530,7 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 科创板百元股达82只，寒武纪股价最高 - 证券之星\n• 12月2日科创板融资净买入排行榜：寒武纪融资净买入居首_每日综合_数据解析 - 证券之星\n• 12月1日科创板融资净买入排行榜：寒武纪融资净买入居首_每日综合_数据解析 - 证券之星",
+      "summary": "• 科创板百元股达82只，寒武纪股价最高 - 证券之星\n• 12月4日科创综指ETF富国基金份额增加2400万份，重仓股寒武纪、海光信息、中微公司_基金提醒_雷达 - 证券之星\n• 12月4日科创综指ETF易方达基金份额增加2800万份，重仓股寒武纪、海光信息、中微公司_基金提醒_雷达 - 证券之星",
       "news": [
         {
           "title": "科创板百元股达82只，寒武纪股价最高 - 证券之星",
@@ -1547,16 +1539,34 @@
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52M203MW5lVTJac3NuMFBCRi1wRnBEYzZmVllZVk55azAybzlmYVlZS1AzMFdydW1wdUxUNExhOUVPcnFhS2VSdzN0N19aSGFaZ2VBdFRRVjdTcC1LQ1JfSQ?oc=5"
         },
         {
-          "title": "12月2日科创板融资净买入排行榜：寒武纪融资净买入居首_每日综合_数据解析 - 证券之星",
+          "title": "12月4日科创综指ETF富国基金份额增加2400万份，重仓股寒武纪、海光信息、中微公司_基金提醒_雷达 - 证券之星",
           "source": "证券之星",
-          "time": "Thu, 03 Dec 2026 00:51",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTV1p5Z2NXRHRqVGgwRDhOS1BhUVZCNkFPd0JvZTBJYjBGbF9iWUFKNG51TEMwb2lLUzRWTkZoNkFWclUyNlhVUG8xa3B1RXpkVXY1REc4ZEJBYVFNR1AtVkZR?oc=5"
+          "time": "Fri, 04 Dec 2026 22:42",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KbzJKLWZueGJ3RXp2ZkkzdFRhamlkSnNGUHZOSEJRS2VBU3lFY1BFNXN4VU1LcnFNTlFQTFVSeHJXei1TaHBhcHE4bmV1TWk0NjNhdUVKdVVpVGUtTDBjbnhn?oc=5"
         },
         {
-          "title": "12月1日科创板融资净买入排行榜：寒武纪融资净买入居首_每日综合_数据解析 - 证券之星",
+          "title": "12月4日科创综指ETF易方达基金份额增加2800万份，重仓股寒武纪、海光信息、中微公司_基金提醒_雷达 - 证券之星",
           "source": "证券之星",
-          "time": "Wed, 02 Dec 2026 00:51",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52WWR6cTBrNFVfVUNQNUhNUXN0eEt6cDhMQjVlSE1sRHlkSXMxN0UxYnpYQ1JiYVlaNWtTTUJlQUlZLVEtVDhiVmFydnRJTDNUTjFNcktRaGloczAycnV6UkRB?oc=5"
+          "time": "Fri, 04 Dec 2026 22:42",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14aDhiT3JZakVIclIzUGd1TEpGeDZNb05ta1FVN1pBaDFMdXkwZmxNdjR1TkpubGhENXJLaWFvd2g5N1d3R0JDWlk0VW1pcDJESUtDRFhBVURWck9xM1JTRzdB?oc=5"
+        },
+        {
+          "title": "12月4日科创增强ETF华宝基金份额增加1500万份，重仓股寒武纪、海光信息、中微公司_基金提醒_雷达 - 证券之星",
+          "source": "证券之星",
+          "time": "Fri, 04 Dec 2026 22:42",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IMWEyNTNhazB1dGZOWm9KSWVqVUVQV0djTlpWaDZINzdIaUZ5aDlJSkEzLXFpYm0yNGtacFNCclJtZlpIUjZLRlBoQU9oM0cwMWFjVnhIZWlHQ1BUZm9TcWpB?oc=5"
+        },
+        {
+          "title": "12月4日科创综指ETF鹏华基金份额减少500万份，重仓股寒武纪、海光信息、中微公司_基金提醒_雷达 - 证券之星",
+          "source": "证券之星",
+          "time": "Fri, 04 Dec 2026 22:42",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBma2t0SThOY1Q3M094LTZUcUZja2ZKOGNxUldQTXN4ZVdra19SMV9zSV83amdScUhfMHFBVmMyVnlROFNVWGVHRkd2NHF5NHRQejhvdEpiV213QWM2UFBpY3FB?oc=5"
+        },
+        {
+          "title": "12月3日科创增强ETF华宝基金份额减少500万份，重仓股寒武纪、海光信息、中微公司_基金提醒_雷达 - 证券之星",
+          "source": "证券之星",
+          "time": "Thu, 03 Dec 2026 22:49",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zYVNQZDYwN0gwMHl4dUpMekh3WGppN1lRbHpVT1JKR25UQWNCVUh3cFFpQzZKSFRMN0c1OG1mT1dOdkVNelFGTzVGWW1obDlXeTUyVkJEbndTWlQ0Sk8xZ0h3?oc=5"
         }
       ]
     },
@@ -1569,7 +1579,7 @@
       "open": 40.8,
       "high": 41.17,
       "low": 39.25,
-      "volume": 17122764,
+      "volume": 171228,
       "change": -0.98,
       "changePct": -2.42,
       "history": [
@@ -1620,13 +1630,19 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 销量腰斩背后，赛力斯告别华为红利期 - 财富号\n• 豪车榜-豪哥说车 - 新浪网\n• 年底算出货量账：能完成销量目标的新势力车企，可能只剩极氪和零跑 - 富途牛牛",
+      "summary": "• 销量腰斩背后，赛力斯告别华为红利期 - 财富号\n• 常山北明(000158.SZ)：前三季度向华为采购昇腾服务器金额占采购总额的2.30% 相关业务规模较小 - 凤凰网\n• 豪车榜-豪哥说车 - 新浪网",
       "news": [
         {
           "title": "销量腰斩背后，赛力斯告别华为红利期 - 财富号",
           "source": "财富号",
           "time": "Thu, 03 Dec 2026 00:44",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GbGRaYkgzbGVydFNsOHU3QnMwMkNGQ1ZxaHVCcGFxMFpFQTFicXlvaU0zYnhTX2hvbGNaRncyMUlVQWZXcXNlbk1XTFF4UnBna3dlRXhxdGVOcXBpQzA0eEFVSkVtVWZSZmQ0?oc=5"
+        },
+        {
+          "title": "常山北明(000158.SZ)：前三季度向华为采购昇腾服务器金额占采购总额的2.30% 相关业务规模较小 - 凤凰网",
+          "source": "凤凰网",
+          "time": "Fri, 04 Dec 2026 11:46",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfUFlvV1poMHhGMnROVnpHRTNtdC1XeE9kNmVPdHhUTnBUa0xaSnpBNXRDWEdSYXNQUlBmdEM1M0Zka201LUVhZTU4R0g?oc=5"
         },
         {
           "title": "豪车榜-豪哥说车 - 新浪网",
@@ -1790,13 +1806,19 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 【券商聚焦】中国银河：险资增配股票资产维持行业推荐评级_滚动新闻_财经 - 证券之星\n• 【券商聚焦】中国银河：险资增配股票资产 维持行业推荐评级 - Moomoo",
+      "summary": "• 【券商聚焦】中国银河：险资增配股票资产维持行业推荐评级_滚动新闻_财经 - 证券之星\n• 研报掘金｜中金：优质头部寿险有望迎来估值修复，重点推荐中国平安，目标价99.40港元 - Moomoo\n• 【券商聚焦】中国银河：险资增配股票资产 维持行业推荐评级 - Moomoo",
       "news": [
         {
           "title": "【券商聚焦】中国银河：险资增配股票资产维持行业推荐评级_滚动新闻_财经 - 证券之星",
           "source": "证券之星",
           "time": "Wed, 02 Dec 2026 09:56",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9paVpIZ0hUajhReTdyR1JuVnNibmVfR2lBY3Vld3owQjlIYlJoakw3MTNDbjd2bEMtd3NYTG52eE9Oa2QxU05vZ0NzSklsWUtIdzdNYUw5REZZX0lLMzJXNw?oc=5"
+        },
+        {
+          "title": "研报掘金｜中金：优质头部寿险有望迎来估值修复，重点推荐中国平安，目标价99.40港元 - Moomoo",
+          "source": "Moomoo",
+          "time": "Fri, 04 Dec 2026 23:45",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NeTVlRkxaTmJ3eEI4SlE5a2tVay1pbVVZdG0xdkVTczJGREZLVE94NENFbmpCck1CMkJEVnlIZWRWVl92WS1xMmxPX1NmdmVObERETVF0SUI2OUtL?oc=5"
         },
         {
           "title": "【券商聚焦】中国银河：险资增配股票资产 维持行业推荐评级 - Moomoo",
@@ -1815,7 +1837,7 @@
       "open": 42.1,
       "high": 42.35,
       "low": 41.43,
-      "volume": 123347601,
+      "volume": 1233476,
       "change": 0.13,
       "changePct": 0.31,
       "history": [
@@ -1887,22 +1909,22 @@
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5UVE1TkNfbnBpTXdMQU1Id1kwRG1MYkFld2d4TW1HS0dSSzVZWmw4OTZJOXRncDkyWk5BczBXcE93MDV0S0JVNk9jWmkycy0yQ3hzZnhXRkd4THR3SGNOLQ?oc=5"
         },
         {
-          "title": "招商银行：2026年半年度利润分配每股派现1.043元 - www.caiwennews.com",
-          "source": "www.caiwennews.com",
-          "time": "Fri, 04 Dec 2026 11:46",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xdkVaNC1saXJ0R1huemtGUkJFZU10cGVxYWhFNXU3S3B5eV9ueUYxRUI2bXBUQzVSWmYxazE2RFRwSVZBaW43TUhOMVE1MlV4YWxmSEJicHdGbGV3?oc=5"
-        },
-        {
-          "title": "招商银行东营分行违规被罚 贷款“三查”不到位 - 新浪财经",
-          "source": "新浪财经",
-          "time": "Wed, 02 Dec 2026 03:04",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wcWtnUll5RHBJWFVNMVpFc3o3TmNGYXJsMUtyM2czWjJqaXZGUzF5bnVBdWtZUEI5Y2NubE4zb3ZFOHlodmJ0YUtSd0ZWS1VRS2lXc2ZDdGpQWlF5WFdwRTdTVng4R29YY2REalhZWkJZQUd0NU1TMQ?oc=5"
+          "title": "招商银行(03968)出现大手卖出380万股，成交价$51.4，涉资1.953亿 - AAstocks",
+          "source": "AAstocks",
+          "time": "Fri, 04 Dec 2026 08:08",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR2NHOE1sdUMtT1FzWWVCSW9jOE9VNGk1SXpIc3BsTkVUUFF0M1VxdEUzcHhzZU9mOWdJUlRSUDB1RVhodk8wYTRfWkNPYTJhX0c2Z0hlTk9lUG1XM3lXazhEdDR0Sll6V00tLTluaFBZQUM3SkhxX0xmczVtUG91RFBnQXdLUQ?oc=5"
         },
         {
           "title": "10派10.43元！600036，拟大手笔分红 - 证券之星",
           "source": "证券之星",
           "time": "Fri, 04 Dec 2026 12:36",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pcDY5czhkQXAtR3gzOE9rWFBSNnJvNGNseXlmZUN3ZTdycGptdm0wd05ybTdybzVNOGZ0cERqa200YVc2WTdtY0x4Q2NBRXNWWW9XeHpfcS1YS3RvNFQ2ekRR?oc=5"
+        },
+        {
+          "title": "大手笔分红，10派10.43元！600036，最新宣布！ - 证券之星",
+          "source": "证券之星",
+          "time": "Fri, 04 Dec 2026 13:08",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPdmdKOUZiaFY3WnhqRmE5YnlnVVFFXy1ZQldMcUFvYnpXQmRITXUwTlUtcEU1MDJZTE02M2R3Wm93djktdnV3QUw2a1lxakJQdzVzMlpHNmpNbGVBWTd3VEJn?oc=5"
         }
       ]
     },
@@ -1915,7 +1937,7 @@
       "open": 73.85,
       "high": 74.96,
       "low": 73.4,
-      "volume": 31095573,
+      "volume": 310956,
       "change": 0.41,
       "changePct": 0.55,
       "history": [
@@ -1966,19 +1988,19 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 五粮液大手笔：拟13.39亿元投向31个项目！最高百亿注销式回购已耗资19亿元 - 东方财富\n• 五粮液：累计回购2593.72万股，耗资19.01亿元 - 新浪财经",
+      "summary": "• 五粮液大手笔：拟13.39亿元投向31个项目！最高百亿注销式回购已耗资19亿元 - 东方财富\n• 五粮液：累计回购2593.72万股，耗资19.01亿元 - 新浪财经_金融信息服务商",
       "news": [
         {
           "title": "五粮液大手笔：拟13.39亿元投向31个项目！最高百亿注销式回购已耗资19亿元 - 东方财富",
           "source": "东方财富",
-          "time": "Fri, 04 Dec 2026 09:31",
+          "time": "Fri, 04 Dec 2026 21:31",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96S0lpVXhoSnl2b2tLQWVYVkc4ZUlfdDlubWVBYXZLZTY5V2tEQ2oxMlEtdjhsVlV4VTNlS3k0NFVfN2xuRUpzdTBRNVZzcXlZeWlsUE5JWmI3YlVsMW40WjJRUQ?oc=5"
         },
         {
-          "title": "五粮液：累计回购2593.72万股，耗资19.01亿元 - 新浪财经",
-          "source": "新浪财经",
+          "title": "五粮液：累计回购2593.72万股，耗资19.01亿元 - 新浪财经_金融信息服务商",
+          "source": "新浪财经_金融信息服务商",
           "time": "Thu, 03 Dec 2026 15:11",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15UGVlNjZsWEg0ejZ2X05tdnlOSF92UWtVb2pVRnJiQ2UyZjVGeUJwRlJVMlpYb2lsNzY4ZVI2WlZqa2xqalRVYlp3TkZVY0hfZ3NFUTN6UXRfTnpzeXV3ZzRZM0hkNWotQ256VjJ3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfRkJQZWF5TTA0RnYxV0ljM3hVVFZWOXdqWFpBQV93Rk9pRzdvbm1WZU54WVRUWDVTaDR1QmdNUW1MU1VRenU2bmIzX1hiTUZIcjhrX3hITUtuZmFfWjBmYTFsRi1OdHMxTmUtMjNkWk9ya2NXdUhQSVZPVC0?oc=5"
         }
       ]
     },
@@ -1991,7 +2013,7 @@
       "open": 9.07,
       "high": 9.19,
       "low": 8.93,
-      "volume": 512567269,
+      "volume": 5125673,
       "change": 0.08,
       "changePct": 0.88,
       "history": [
@@ -2075,10 +2097,10 @@
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BQ0I5X3lCc3NacWtsSklFQmJMaHJLdXo3b2owRXh2SlFrUXRaYnpYdXpDTUtzbV9WSjZwLTN1RkE5M2JfaDRreWRrZDF5eC1ya0xOUzR3RDEyMGg5?oc=5"
         },
         {
-          "title": "工商银行(601398.SH)：2026年二级资本债券（第八期）（债券通）发行完毕 - 富途牛牛",
-          "source": "富途牛牛",
-          "time": "Thu, 03 Dec 2026 08:50",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMzlNVlF6YjZBanNqdkszOHJZRnJlWXlKTTJoVmdHQWlZMWcydHJmNEpGQTZzdWdQVzQ4MFlHSTVLZzNCVTlTV2dXU3B2a1FjcnZKQ29qcFR0bmdzT21NU0pEYTlaTGtVNTN0Q2FhZ3dRVDB0T3V0emFnSjk2YTlCbzZ0N1NDVTZJd0hUVzNKNFpod01wMW5leGF3?oc=5"
+          "title": "工商银行发行200亿元无固定期限资本债券，票面利率1.86% - 财中社",
+          "source": "财中社",
+          "time": "Fri, 04 Dec 2026 09:08",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNDYwdlNhQm15bXhqc0ROemxTX2d5UU5lY1g0YllHWXJzTWlOMWktd2Yxa0x5T1BJbDNaeGk3Mkxoc0NnV3lSaElRX291SkNLTjJWdU1PVTAxdFNCM0VGVHN4ZWY?oc=5"
         }
       ]
     },
@@ -2242,19 +2264,13 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 腾讯股价在卖压与动能信号不一的背景下，于 HK$344.6 附近盘整 - Traders Union\n• 腾讯股票技术分析：卖压持续，市场关注 HK$334.16 支撑位 - Traders Union",
+      "summary": "• 腾讯股价在卖压与动能信号不一的背景下，于 HK$344.6 附近盘整 - Traders Union",
       "news": [
         {
           "title": "腾讯股价在卖压与动能信号不一的背景下，于 HK$344.6 附近盘整 - Traders Union",
           "source": "Traders Union",
           "time": "Thu, 03 Dec 2026 02:58",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUnNnWnRZYVNwZnlYUGJybXNHMnpfZ19YZ21DajRFbWtJQ3JJZl9GV2F0d3BNMGEwVWF2Z1Z2ak1MOFdGc0x4WndPWm9laTV5SlZSekdQbFdjRnJRVXh6ZUU2M2owVE82dW9iWHhlY2k1elc4RXc1eHAtd0Q1N2xDUEFQR0tzOWo1eGNLQ3lVOG1hM0pjaExrWA?oc=5"
-        },
-        {
-          "title": "腾讯股票技术分析：卖压持续，市场关注 HK$334.16 支撑位 - Traders Union",
-          "source": "Traders Union",
-          "time": "Wed, 02 Dec 2026 02:48",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDlMUHNuWThPd05nVXBxeU5zM0ZELUVpdzJoUjRpcU1ud3JfLUEyMnBDczBaa0dEdmhiUEUzVmFwa1BfcDVfUmk5X0Y3WUM1Zm83bmNkZmo2SExvOVRfY2QxM0NLdUxqLTRSLVV5bmRoemR4QW1IX1VzdmdxVU9XbDNHdUhlbGVFV3VHeEh4Y3FwYkw2RUE?oc=5"
         }
       ]
     },
@@ -2318,13 +2334,13 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 阿里巴巴－W(09988)出现大手卖出7.99万股，成交价$83.8，涉资669.562万 - AAstocks\n• 【早报】事关AI，阿里巴巴、英伟达大动作来了；长存控股IPO获受理 - 财联社\n• 港股ADR普遍向下 阿里巴巴跌近1% - 香港電台",
+      "summary": "• 阿里巴巴－W(09988)出现大手卖出3.13千万股，成交价$83.75，涉资26.214亿 - AAstocks\n• 【早报】事关AI，阿里巴巴、英伟达大动作来了；长存控股IPO获受理 - 财联社\n• 12月3日港股通科技ETF广发基金份额减少350万份，重仓股腾讯控股、阿里巴巴-W、小米集团-W - 证券之星",
       "news": [
         {
-          "title": "阿里巴巴－W(09988)出现大手卖出7.99万股，成交价$83.8，涉资669.562万 - AAstocks",
+          "title": "阿里巴巴－W(09988)出现大手卖出3.13千万股，成交价$83.75，涉资26.214亿 - AAstocks",
           "source": "AAstocks",
-          "time": "Fri, 04 Dec 2026 09:13",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aTjFxZ2l1Z3ZleEJyNGF5WXlXZ0E3RnMtNTkwUEVaaTVJdU55Vjh6ZGk3WlBUX0NtNlp4Q3lwYm40cGhVc3NnUDk3TUxvUGVIb2dmYVRhU3NMR0ljdDYyZkFyS0xVZGFjdzF4Ukl3NkY4emc?oc=5"
+          "time": "Fri, 04 Dec 2026 08:08",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdklIMGV6RnJZRDJxUm10ZTRpeVAxSTFaaHFTY2pMY1FGUmpFaWlKc202X3VpczUtMnNHSWtVbEhldEU3SWFHSlJwTXVxOHFaQ3NjVnFYNExwOHVxb2tjOGc0VWNqSGc1MHpGRkRiaW1FbkNOWDQwZTdDaGNZRXhGRUxjUVRodw?oc=5"
         },
         {
           "title": "【早报】事关AI，阿里巴巴、英伟达大动作来了；长存控股IPO获受理 - 财联社",
@@ -2333,28 +2349,28 @@
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IV2lUNGJER0RrZDVhX1BaMWJLMlRhMGUyNnJZUmgxcDN0anJHMFY2T29STzlfcWlQWGxST1ktUExZRnlKOFVrSw?oc=5"
         },
         {
-          "title": "港股ADR普遍向下 阿里巴巴跌近1% - 香港電台",
-          "source": "香港電台",
-          "time": "Thu, 03 Dec 2026 23:23",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMG5XOUJQSDYtaEN5Zms5bUhTenZqWl9oYmdOZXJJemVpVERrWU1Ma2c5NEZmTGJQUTdTaXZtSnBwX3FDMkFtX1ZvWDladjRnZTZsWjJlODVHLXdYaU85aWtvRVVnVGZEUTZacDFNb1gtUndaX2NDS2JqY3NMcnpROGxUb0NsNHVGVXRXekRpUE5BYkxvU1d6Q2g2ZnQ5ZDdKVjZR?oc=5"
-        },
-        {
           "title": "12月3日港股通科技ETF广发基金份额减少350万份，重仓股腾讯控股、阿里巴巴-W、小米集团-W - 证券之星",
           "source": "证券之星",
           "time": "Thu, 03 Dec 2026 22:33",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14Z0F4T2ZCSVVVV0ktYnF1MEUxVnZLcGpJZlpJSDB0NllycGYyQ3dTTW0zMk13UlVDRVJNakpTWF92VkVvdkdfMlVEQzdHbWhFZGt6ak0zX2Z0OHFGbDJ6ZkFR?oc=5"
         },
         {
+          "title": "阿里巴巴－W(09988)出现大手卖出7.99万股，成交价$83.8，涉资669.562万 - AAstocks",
+          "source": "AAstocks",
+          "time": "Fri, 04 Dec 2026 09:13",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aTjFxZ2l1Z3ZleEJyNGF5WXlXZ0E3RnMtNTkwUEVaaTVJdU55Vjh6ZGk3WlBUX0NtNlp4Q3lwYm40cGhVc3NnUDk3TUxvUGVIb2dmYVRhU3NMR0ljdDYyZkFyS0xVZGFjdzF4Ukl3NkY4emc?oc=5"
+        },
+        {
+          "title": "阿里巴巴向全球科学家开放科研大模型服务 - 富途牛牛",
+          "source": "富途牛牛",
+          "time": "Fri, 04 Dec 2026 02:58",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVDI1SFVEaHBzLWg4b1l0TjJVNkhrZUlQZjFVUTc4TjBSM1JRRHE3NTkwNm5fdjRzU2xZdlV5Zk1TWEJqQjZPeUNCZkVOWDc3a0trdFlCZmg4RFYxVzNNczd5T3didW8yZ2JOam9RcnNXNzI1UmxjUHZTUGF2R0NlVGtvWDdUZHVZU3J4Xy1ZaWtBQzhJaFFsa1lNbUYxeDM1aWl5Z3lwLXYxaFhUWVJtZWFGZlJkNTF5Rms4?oc=5"
+        },
+        {
           "title": "阿里巴巴－W(09988)出现大手买入7.21万股，成交价$83.65，涉资603.116万 - AAstocks",
           "source": "AAstocks",
           "time": "Fri, 04 Dec 2026 02:08",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DQXZPc2tFZVFCYi1Gc21nY0V1QmpfcEdpeFllUXBRMUp1M3RDZXZJUEVhR01BS2p3ekFyT0g4bHVRT3FCT3pSUlJMb2tLelRyQ0VHd2NSWmVRbTh6NUJtVlhoTk8ybUtCOC1vZFV5OU5aa0E?oc=5"
-        },
-        {
-          "title": "OPPO与阿里巴巴深化AI战略合作，小布助手已支持调用支付宝200项服务 - 富途牛牛",
-          "source": "富途牛牛",
-          "time": "Thu, 03 Dec 2026 03:22",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUU4LXgyTnhVVHYtdGsyRjB6djc2bXItdHhvNTJOckpMSk5DcEFSTDlxQ29FQ0NLXzlaMHk0LUlnSDVrSE1QTExwVjFjVTdsTi04UlNQWmFUU2p3b3AyRHVSTWNxaUlvamxYVkpTMzF3QlFpcW1UUThPOVFOTTNuR3VmbmgtZ1lDTXBxVDV5ckdfTzJ2eHJsb0dYbC1JWFppNXFOQ2NjWWhvaHc2OUE?oc=5"
         }
       ]
     },
@@ -2418,7 +2434,7 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 美团（3690 HK）买入：3Q26 非交易路演电话会议要点 - Moomoo\n• 恒指跌264点本周累跌422点或1.9% MINIMAX劲升17.2% 梁杰文：月底或有粉饰橱窗｜港股收市 - 星島頭條\n• 恒指高开29点 科网股个别发展 创新药股造好 康方生物飙6.3% - 星島頭條",
+      "summary": "• 美团（3690 HK）买入：3Q26 非交易路演电话会议要点 - Moomoo\n• 恒指跌264点 本周累跌422点或1.9% MINIMAX劲升17.2% 专家：月底或有粉饰橱窗｜港股收市 - 星島頭條\n• 恒指高开29点 科网股个别发展 创新药股造好 康方生物飙6.3% - 星島頭條",
       "news": [
         {
           "title": "美团（3690 HK）买入：3Q26 非交易路演电话会议要点 - Moomoo",
@@ -2427,10 +2443,10 @@
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5leWFBM1FRNzUzX3E4X3Q4SEI0QVdSdW50SlJqRk9qOWFIOWM0dmxRMWJ4eVZDa1UtbTE5VXBIbS13V3JOQUhCUGp2NXl2ZUFLZ0NJSmdKLVdrUGhF?oc=5"
         },
         {
-          "title": "恒指跌264点本周累跌422点或1.9% MINIMAX劲升17.2% 梁杰文：月底或有粉饰橱窗｜港股收市 - 星島頭條",
+          "title": "恒指跌264点 本周累跌422点或1.9% MINIMAX劲升17.2% 专家：月底或有粉饰橱窗｜港股收市 - 星島頭條",
           "source": "星島頭條",
           "time": "Fri, 04 Dec 2026 01:25",
-          "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQMVY1UW9lR2FhQUh2V1FHRXYtaTFMUGhtbkVlVTdibGlIMjg3VVh5UTNoTDlYUVZoSWlxTGVJM3dZWUd2SHI3OV95N19pZnk2MjJrY3JEOENIMTJnczllaURYRWJ5d0lkbjcyeWJWb2RtTzc4ZmpNODlrNC1pOUZ1MEw3OGVFZGV4TExEUFAtMHBGQmUtQVY3OUF2UmdLWTFONHhPLUlUMGxjYWhZOE03Mm1UV0JiQnVUaERWMS1MbHpXdENnSjg3eEpkVUFqYnRqcGdsZTF3bDRIenZkY0RHS09jQ2d3NzdqNTFsUmF0b3BqN045SUlHR3ZZM01GZW9pUnlUTjJ5cjZ5X1BoODBwejhJYzdUM21BcXpDZHVzR3ZhSVdUYmNBSTFCWW9XZHNTM2tHUzJUdVQwMG5xb1JsNjBsVHN5OWFKVVhTQ2xBdnJZSzlaYUVFVy10T2N0R2pWaFRrelZrTi1DVXVqZmIyZDJEUHp4QWNrZVlrdlZLUHJtd1pZZXMzNTJRX1BVQmQ3a1FFSFVMRW9lc1ljMGVHSEJyeW1nYWxUazZxTGFTWmdIMUFWS0NEVmp0emNOMHhIYVJBemhhSQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNVUhtc3ZzQ1VsdEUtbWtJWnU2Ml9lbld1S3lha1VLSGVfS05UcThFM056UDVHWlVnTjg4V2hDNTVDU0J6UXdFTTM4WDIxaFRsVk9QSmc5YmZNQ005SkJPZ3AybUZiV2k4R21QaU13SWhtdGpFN3QyTVZ6bURRVnloZ0hSZWlMZkRyMi1DbzdfRWtHX0haMEZKeDFhaW02U1k2VE1yaDhRVTFlc0pxbG5VNVBUV3pmS04xd0hGWVF2UnVHN2dfOVlDMXNYMzJBaFdPLUxHbzR1Yk1wNWlXaXFQcDBpRlpic0R5TnNJeFhvck04OXEwNlotV2FTTE0wLVlNbHdubVBNR3hNYmtFSjdpc3ZvS3Z4WDY3ZXRPS25wTzVJdThiTkNYaHhUSTRRWnNMRG9HVjdyWV9ic0pxNDNGTVJVaDVPSDNUVl9JdmwyVlJaNVBidXU2aGt1ME8zdmtsNW91UkJQMkRldXZ2ME1RMFFBdUNCN3UtU0tHa293aWZpLS0weUZOUnBCTFNOaW9HMkNJYnllRkU0c0lqZzYtTEtDQ1dLNFJHZmhyd1VZelk2R0VSN0lOUEdtNA?oc=5"
         },
         {
           "title": "恒指高开29点 科网股个别发展 创新药股造好 康方生物飙6.3% - 星島頭條",
@@ -2439,16 +2455,16 @@
           "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxPY0hwTVpqODU4VlZ6elN3bks3UXFGWnRNN0x5UDZYbHEzYk1pcUhwWmFERUVnQnlHUkgyWXFQVFZhZHhHOHZ3b2QxazYyRDY1ejFTNVpERDlYOGVuam9INmRVNDJTRzFsTS1MNF93eGR2UWRxaS0wdXFoLXJwQURzb3R5dmdaOUcyYjZQZ0U1TjZwNXJuVmpEZDRWbUEzUDlfMnVoVFFwcnRDcmZFMWp4bjl3aE12U2hicjRqQnh4Y0NueVAyWXFaUGJHR2ZWQUYxYmI4RHhGbk5PVDJUVzQ5ck5RQVFWcjczeGZFamlKVmUyUzJuM2JVcHRnbWJvV0xVV3hVREU1R3Z1UkVaN0d5SzRNU3FscU1IRm1kdUxnaDV4bjdQNFlVYWRxcTNvMVB0d0IxU2stREZvcmtfODduc19meENCOHJxMG45c3lGbGpTYzY0a1c2a3MyNTRUQzFLcXZ1dC1BZ1pBYVRqVGktSTRRUDFKaHk4MW9DdElfdlV1dXZa?oc=5"
         },
         {
+          "title": "恒指低开75点 科网股偏软 MINIMAX推新模型飙近15% 智谱升7% | 港股开市 - 星島頭條",
+          "source": "星島頭條",
+          "time": "Fri, 04 Dec 2026 01:25",
+          "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxQRU5VSGVJZUZ6U25uLU5ZcFFDOHlpaFZVUzU0czY1WEFkNTN4ODNEVm9QOURBd081djhuV1dTM0w1a1lJLUI1cHZvR3JOUFJsQ25sQnJldVoxcEo1ZzBDWHFBdU1FWFJoMUw1cFR4dE0yNXNwYnJiVXJQOEpEY0NYQkhiNFN6Z1RnUGdZTkx6aEpYT3RTSjIyTm5xcTMtUjhDc0wySWQ3ajVoT2RiRmpYd1hZVllncnh6Z2J1NS1SVGJ5dnNUMHJJSHVzeUVoSnE5akl3bGhHMHcxb19fZF9NQnozRFNQQlp5QnQzelQ0bzRyNTNZZlpLMzNsMWsxOFdwa3VFb3lINGtNVVhNeTZxYXJYa3Rzb05qU0RTRVNnbnNzSHYxa0VCR01wemFOOFM3UklxM213X3dZbTRGaW9KcDNYYXI4VkI3NXFUSlN0OWxYd1IyNnRGaEE4aGdQcVZWU28wN3JQSUNEc2FGX2VDbkdza3FWN3BYWkhhMTg1TW9tRlkyMW9wMVE5WWNLZmtj?oc=5"
+        },
+        {
           "title": "恒指半日倒跌190点 科网及濠赌股受压 华虹宏力逆市升近3%冠蓝筹 | 港股开市 - 星島頭條",
           "source": "星島頭條",
           "time": "Thu, 03 Dec 2026 01:25",
           "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxNSTdpTFpUTUpYQ0lfMHNRYTY1eHBjSzJOOHA2LWFPR1lja0FBVG9JZjNkNG14TXB3TWpwTU8zZXBEc2N2aHZBNEM1YkpxZWRSbG5DQWxRVS1jV0dzYVVURUpydEtYS2VZTlE4SUllVl9ZYXU4Y19aak5Bb0tGdFB4MWdsSHpTbXdEbHJieXZNaDNER3hrZTVtcC1xYjNYdElmZEZpa25HcHVlTnNvQjNaSkRRemxVOTk1QjEtYWJjTjVRUWZUMjlZNlFiX09zVkNCS0Z6bDZURFZ3cVZkYVhoR21abkkwcEFWZ3hCbmRINTBkMEdNNUFnbFIxSWRUeDZjR2tOUEJXRU1sSGo4ekxZVnB6eTFtNjRBZnhOQVFuYWRzWFlPUjB3YnZZekJteU1kYy03MmwtZjdra0dJa1Z3dmxCWS1VRnotUDc0aFRNNVhlaWZ0NjNTWFhVM0RrYllCQWh5NzNPNmcxVGJCZTNVa2JYVkxIM1pVZTVJeXBuN0lWZzFnZWkxNm01TUVTN0RhUkpSbkhscmt2WUZJdVRTd3JHcG9DSklNQ3Y2WWZrNjNYa3NUNHU1dUhNQ1JPUmpRYVM2R1JOU3BteGlDQ2w3X2p0Zm0yR0pU?oc=5"
-        },
-        {
-          "title": "中移动又届吸纳时｜唐牛 - 星島頭條",
-          "source": "星島頭條",
-          "time": "Wed, 02 Dec 2026 04:51",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSlowMnU2NzJ0clJJQlFwMXNEM0tvb3RfQkVxT1k5ejhaUzRqZG5jZWZnQ21zaUpTOEhtdWJ6UzRzZmFRbjlmMHh6VDJzRHdHZ2hBc2F4UFRCeWk2VElUNU1UNWNBTldtRlZZblExeWRQSGhOZ21UckJwS2JFMUJiLVZJVy1rLVB1cEVGWGF1R1U5UlN4R2Vja2FSRVotQ3pSQXpjZ3JjdVd6djNPTHhiVURISko5bFBNdEJGM2loOGtLSGJJbEkyb3lmYlAyQnFUcU93YTIydUNSRllsMl9Z?oc=5"
         }
       ]
     },
@@ -2512,31 +2528,13 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 小米集团－Ｗ股价下跌，内存成本上涨推动智能手机提价 提供者 Investing.com - 英为财情 Investing.com\n• 持续抛售压力下，小米股价能否守住23.08港元支撑位？ - Traders Union\n• 港股利好消息排行榜【2026-12-04 00:00】 - 财富号",
+      "summary": "• 持续抛售压力下，小米股价能否守住23.08港元支撑位？ - Traders Union\n• 朱红 - 恒指续整固 留意「59764」 | 窝轮热炒特区 - 星島頭條\n• 小米股价今日为何下跌3.5%？ - Traders Union",
       "news": [
-        {
-          "title": "小米集团－Ｗ股价下跌，内存成本上涨推动智能手机提价 提供者 Investing.com - 英为财情 Investing.com",
-          "source": "英为财情 Investing.com",
-          "time": "Wed, 02 Dec 2026 05:28",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoaHM2X0FPS3dEdGowUF96a0lCWHRBRWZUazkwa29pcGZhNVhueURsMHpOTWQ5WHhJLWJXMHBONEltYndEMEZmcGplRFJUbkU1SFZLOExWdkNKRm1YYXF5RjF4RUdZTEZQNHdHUVgxeG0?oc=5"
-        },
         {
           "title": "持续抛售压力下，小米股价能否守住23.08港元支撑位？ - Traders Union",
           "source": "Traders Union",
           "time": "Fri, 04 Dec 2026 05:13",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOemhMenRhWElwS05wWWxVSnpzUmExMkhlaGxSOUVmT2ZRQm5rM1YxSHVoakM3Tmg2OUhKT3ZoRGh0dUVzNVN0ald5S0M0LUhraHZYcWJxM0l4R25CMlFTa25aX2o1WEg4NDBJUW1rUTl5XzFiQkdDZjFrRVc3TV9sa1hNbkgxZXBBaVVZSQ?oc=5"
-        },
-        {
-          "title": "港股利好消息排行榜【2026-12-04 00:00】 - 财富号",
-          "source": "财富号",
-          "time": "Thu, 03 Dec 2026 16:03",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcWVJcUdaZERkcEFGZ1Fwc1hFdFZnSUxvTFh5OHhzOVRPYjNCVE0xYXpqeHlxaTJldnZnUmMxYnNXSzQybGdaWjh4Mm80bkRVM0lHSzYwVGNlUkRlOGktV250aUF6UllpbkdvaVIwSThza3RWcmFSdXlOSXM1amlwTXFCZmUtMk1ocHFwTDFnLXNTa2xOa0s1NkpZMlZXeXBoaFNQNml4eHZxNTE0Tk5EYWdtQm84TFViUWx6V0pFVl9TU3kzUW5jMFlMU3h0WUg5aGtUVGlLNkV5RFZGeHdPRlh1M3BOZ3pZa2tTQWhaMDZINU92eXR3cEF2c1FyMkdHNzVCQg?oc=5"
-        },
-        {
-          "title": "新浪网· - 新浪网",
-          "source": "新浪网",
-          "time": "Wed, 02 Dec 2026 02:34",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPT3FBMFVxT1NCenRQb0ZoM1hLRUZSYzRkMXdFUDRjZUtNSGc1ajVlLVVvS2JJYnRzVjEwN1M5WWlDODM0TS1zN2EwTng2M1F4VEJ5d1Y1WjhMVkUxLTRjYS1iaw?oc=5"
         },
         {
           "title": "朱红 - 恒指续整固 留意「59764」 | 窝轮热炒特区 - 星島頭條",
@@ -2549,6 +2547,18 @@
           "source": "Traders Union",
           "time": "Fri, 04 Dec 2026 02:19",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcDdYUWNwYjBUckQ4ZmlrSHZKMDJaVTVpREJEblFuVEFfNm5TT2l5WUFTanhlU3VrS0V4LTBGTi1Dc3ZrN2NEc3pCZDZJSUVxWmJMak1oNjNGNzViXzlKMmR1ZkFsSTFwWDVteFBELUZPMmhBZzNUMzJGYU1oMDh0SEk0VlVpakNPNVNJWTNpYjM?oc=5"
+        },
+        {
+          "title": "小米股价下跌逾3%，存储芯片和处理器成本压力促使其上调价格 - Traders Union",
+          "source": "Traders Union",
+          "time": "Thu, 03 Dec 2026 02:22",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ3Q2UWtlYUVaTlYxTkNMeFA5OUt3bVg3eC1oSlkyZTZhSEp3ZF9kdXZSZjNqUkFXWXVUZW5lTjhGVDdFZ1RvMzdWZlFBeEhhTkloUEcwbzVfWWhmQktmUF9lVkY5ODBlYXVoR2djZ3pIbDlHT1hOUUNVQTdaNERNRzE3NXAtekpaN2FVbjVMYms?oc=5"
+        },
+        {
+          "title": "小米股价技术分析：卖压占据主导，下行风险上升 - Traders Union",
+          "source": "Traders Union",
+          "time": "Thu, 03 Dec 2026 05:05",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3A0V2FNMEVMNGRJNW5ZYl96MGFmNkZ0TFB2T3RlMkpuejdJNERUb0ZiTU1rbUhPaE4zWFU2RUVDeVJBOEt4TS1QbVlZbnNURG12LXpBampOS2hXWmJFU0VwN3lEVGl4Mk14eUhvc1lXWnRxOUZTbTI1T196NVBSUF9wUU5zRkp6MjNnVG4ydkxCQmVRR0R3?oc=5"
         }
       ]
     },
@@ -2561,7 +2571,7 @@
       "open": 140.05,
       "high": 141.18,
       "low": 136.51,
-      "volume": 334956173,
+      "volume": 341870600,
       "change": -11.76,
       "changePct": -7.81,
       "history": [
@@ -2610,13 +2620,31 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• Nvidia股价下跌7.5%，报道称公司或将推迟提交10-Q季报 提供者 Investing.com - 英为财情 Investing.com\n• 英伟达(NVDA.O)股价延续跌势，下跌9%，创下日内新低。 - 富途牛牛\n• 传Nvidia(NVDA.US)为挽留员工将发放一次性股票奖励 - AAstocks",
+      "summary": "• Nvidia股价周五下跌7.8%，报道称公司预计将推迟提交10-Q文件 提供者 Investing.com - 英为财情 Investing.com\n• 英伟达(NVDA.US)内部控制存在重大缺陷 近20年来首次未能按时提交季度财报 股价重挫近8% - 凤凰网\n• 美股 英伟达推迟10-Q报告，股价暴跌！整个AI资金链更危险！深度分析 #nvda - TradesMax.com",
       "news": [
         {
-          "title": "Nvidia股价下跌7.5%，报道称公司或将推迟提交10-Q季报 提供者 Investing.com - 英为财情 Investing.com",
+          "title": "Nvidia股价周五下跌7.8%，报道称公司预计将推迟提交10-Q文件 提供者 Investing.com - 英为财情 Investing.com",
           "source": "英为财情 Investing.com",
           "time": "Fri, 04 Dec 2026 14:07",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LcFBxR1dxN3pZdDIzYW1NTDJGbWJDeXVxOEc4aHc3SVJINTRHdkR5NENpQkxwUmdSNmxzeEgyc0hGSjVZN2kwdVNMNUViY2FXLTYyczFodGF0Q3ZSYzVMSHN4aUwyQUJ2a3FySWF2MnU?oc=5"
+        },
+        {
+          "title": "英伟达(NVDA.US)内部控制存在重大缺陷 近20年来首次未能按时提交季度财报 股价重挫近8% - 凤凰网",
+          "source": "凤凰网",
+          "time": "Fri, 04 Dec 2026 23:00",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nNFVmRjVlai1LWThvQ2pRR0JIbDBUbE80NWtoZXpjZU01bWpNcHRKanhYQnFRSXFOa0tUVEtOUzlUeDFvSTE2TU1qYlc?oc=5"
+        },
+        {
+          "title": "美股 英伟达推迟10-Q报告，股价暴跌！整个AI资金链更危险！深度分析 #nvda - TradesMax.com",
+          "source": "TradesMax.com",
+          "time": "Fri, 04 Dec 2026 22:30",
+          "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNbDFETUdmM0gxT1lraVUxeWNuWXJkbTBtZ3FuNzlCdmkxOWhrc3o2THZBb3R5Q0FmX3RXa05aQlNkNGotbk1jU0VuTXY1NnpoNGl5YVlEbVVEd1JWVDZ1UHk5V015Q2NxdEc2QTU4ckxtaTM1a3JkQTRfTXgyUlZyZjVzNDhsY0tFZjBuckp6YTRhckxROFVxSjFMeFZBZXA2LUdDbmppYjJObW0tbFZiOTg4VkYwT3FXaGh1TkVnUHNiM2JoeTYtWGZkbmw1Mld4ckR1UW1HYmZaNHlscTFxa0k5UWZfR01xUVd2b2IxZmg4MUF0dGlSckxfQlRhYXR0VGFLR2Z5Y3FrR2dfN0tsUy1fczhmdTl5UnpvajFfcWR4Vnk3bDZ5R1F1NE4xY1pwWS13MU1SY3FzVVdIc0VjZDhxbXMxeE0tWUNmQnFNbDByZWdMQUwxLTJTSEpQekhEeVVZTFNVdmwybE9UeVdzeGFkOFR5VDhDcmYzajg2emhGM3d5TmZjVFkyQnpNSUpVQjE5RloyUlRnTWYtSVF3MzJnc19zb0pYb2ZRRHlQczkzUzkzaFdGR1J3?oc=5"
+        },
+        {
+          "title": "英伟达股价重挫，因超6000万美元看涨押注浮出水面。反弹即将来临？| 智慧资金期权 - Moomoo",
+          "source": "Moomoo",
+          "time": "Fri, 04 Dec 2026 08:00",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZlRuMjNRRzIwNElxc0lGSG9lcUVwVlpWZ1RTNlpGbjNWbDYxZ01KUXpYelY0NTkxQ085TGlDbmFwU182YmY3aFdBSHF2MXlfQWpXZmRFazJpd25Hd1IwdldWWDFxZnh4M01NTjV3d0R2dHM1bjM5NFJ4SkxZOXo4bnNZWWNHdlVPSmR0OGtVanR2YWc3Zm9FVHVfeURNY3J0ODBJTzhhZko4aWU5YThMLWFB?oc=5"
         },
         {
           "title": "英伟达(NVDA.O)股价延续跌势，下跌9%，创下日内新低。 - 富途牛牛",
@@ -2625,28 +2653,10 @@
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWVdNdXNXamFZRWVGNjV5dm9xQ280S3BGajRoVy1CMnlPWnJ6dUVPSGdaZUVUNmM4TEtBVVpUNUE4OW9ReGNES3Z2ZktuSFpfcTBPeWdiNHA5ZTY5MnZZZ0pqMVllUVFiOXQ2LVhORGZOd0lockJoYUdSXzdBN2lNLWxteEUwaXRjRF9CODNad0NIWjVTVGxuUGZTbllDaXR2V1E?oc=5"
         },
         {
-          "title": "传Nvidia(NVDA.US)为挽留员工将发放一次性股票奖励 - AAstocks",
-          "source": "AAstocks",
-          "time": "Fri, 04 Dec 2026 00:38",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yTTAtT3llT1YxUU5ScmZINFA1QUx5UVpSVGtrdWhacHFjM0NSYzVybHlXQ0ZILXRHOURidkNPa3hiSko5UEdNZEF5eHprZDRWNFRqU05yZWdqM1MwMWdXQlF3LXhHRnVSVHFRS2hDNTI?oc=5"
-        },
-        {
           "title": "NVIDIA（NVDA）股票盘中跌幅达7.22%，现报139.64美元 - TradingView",
           "source": "TradingView",
           "time": "Fri, 04 Dec 2026 14:30",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zX3FLTTFnZHpHQW5xb2xEOTQ0LWdrb2hGZDBnLXA4QUljN0hGYjI4THpFcVBnQzNNNG5OLTFiT2lQV0w1RTBfcHNadF9iNENkTEJkTkp4czZqVmdBTVpuMTRVZEtfMU0?oc=5"
-        },
-        {
-          "title": "英伟达股价重挫，因超6000万美元看涨押注浮出水面。反弹即将来临？| 智慧资金期权 - Moomoo",
-          "source": "Moomoo",
-          "time": "Fri, 04 Dec 2026 08:00",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMk5qd21kMDhSYUlKWGhHX185SVltUGJpRDROMk9tSTFscG1VMzFqQXhobEdkUzN1Z0hIbG8ycVJfUXZXeFM0QjJ4MldPT3NRZEtGUlk3ZFBNS05BaThianBELXZsSmUyWU9KaVpDeW5kS3hLdE5GZURkOUFDMDBRQmVvZU9sY3FneEtvR2lqaElMYUZxNTBOb0h2S19lSmNQNWswUDhYWU5uVFR4N25pSjVGVQ?oc=5"
-        },
-        {
-          "title": "Nvidia股价下跌逾3%，AI前景再现疑云，黄仁勋国会听证引发余震 提供者 Investing.com - 英为财情 Investing.com",
-          "source": "英为财情 Investing.com",
-          "time": "Fri, 04 Dec 2026 10:44",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CeXEyaGxfWWNKenhxMmJ4aDJGYXhCcVJwNW5WOGtxaF94RjQzSHptbFdYM2puMldMOFZvU1hBVExNRlQzdTVRY1RMU1lQSUJvdkZFaTFIVHpxQ2lQN2p4UDFmdk1leVRjWkZDRUMzcUw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHbkwwTThDWGwtUm05QWRFUkJVWlg3TU1wQWpJeS1xYmNZUGFnSzE3b29CQ095RFlkNk00TXQ5R2NJRG9BOWNQT2RRYzRrVUx5SHdkM1ltWC10amJrdXhqTktOazdyMnc?oc=5"
         }
       ]
     },
@@ -2656,10 +2666,10 @@
       "name": "苹果 Apple",
       "market": "美股",
       "price": 345.87,
-      "open": 349.68,
+      "open": 349.76,
       "high": 350.92,
       "low": 344.27,
-      "volume": 33524654,
+      "volume": 34364000,
       "change": -0.98,
       "changePct": -0.28,
       "history": [
@@ -2708,13 +2718,25 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• AAPL 261204 125.00C (AAPL261204C125000) 股票社区和讨论 - Moomoo\n• George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently - TIKR.com\n• 美光科技(MU)股票12月3日盘中上涨4.00%：关键驱动因素揭晓 - TradingKey",
+      "summary": "• 1倍做空AAPL ETF-Direxion(AAPD)股价、新闻、报价和图表 - Moomoo\n• AAPL - Moomoo\n• 5亿美元专利账单暂缓！苹果(AAPL.US)英国上诉胜诉，3G、4G许可费将重新计算 - 凤凰网",
       "news": [
         {
-          "title": "AAPL 261204 125.00C (AAPL261204C125000) 股票社区和讨论 - Moomoo",
+          "title": "1倍做空AAPL ETF-Direxion(AAPD)股价、新闻、报价和图表 - Moomoo",
           "source": "Moomoo",
-          "time": "Wed, 02 Dec 2026 02:50",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FVVN5b25UVlVRLTZORGVjUE5XM0RrWXY2VHlwWWcxczJzZ0JkaXVySV9qc0RSX3luNUpBZWgxVXpNMEU3aEtNd3ZHQ3AyOVQ5c3pEOTJ1ZVRZNnI5dmxuemh2YTl2X0QtT2QyTE1QRkhYNHc4?oc=5"
+          "time": "Sat, 05 Dec 2026 05:59",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aaHUzM0MwSjV2VW4tZWdmRzZaZVRoUExxMXNMX0pSSFVNVVZMa0JsZFE4T1BFcG53ZmZvQXkxQTYxMDRIb1JXWVRPcWt4dEpULWc?oc=5"
+        },
+        {
+          "title": "AAPL - Moomoo",
+          "source": "Moomoo",
+          "time": "Sat, 05 Dec 2026 02:29",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0N3NPcUpIb2lEa1VzQkdKTmlqZ1J6X1dYRzdRaDFVMUdUMnVWT3dQNHNGYl9ySTlacDkwT3dvRFExS254c3Q2UGNuY2Y1a1BKXzR1ME5BdG0xbWwybHVtNmF2TUJPNXJQcmh0NWxlVmE?oc=5"
+        },
+        {
+          "title": "5亿美元专利账单暂缓！苹果(AAPL.US)英国上诉胜诉，3G、4G许可费将重新计算 - 凤凰网",
+          "source": "凤凰网",
+          "time": "Wed, 02 Dec 2026 13:14",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCOTBOZTl5SDQzcnBoZnJGMmtuRmVEZ3BacWtPc0lNNFZUMmVHWVZfbTI0U3dKSEJ4VERpQ3JQV1RHNFNvV19US0FNeE0?oc=5"
         },
         {
           "title": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently - TIKR.com",
@@ -2723,28 +2745,16 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOenA4ZjI3LUlDSGc2b1JKaFU4b0JtWEJZVGt4cjJwRk5UQ3AzSnF6SHNVTnBqdjB5cnNTckpWaklnVzRoOHMxam4xelVxQm9JTng0djg5QVUtQnhVUS1HVHBlQXJOb2h3d2N3ZlpMdDRKNGVuTjFoYU9XV3RSUnQycnduNlNzSTMxajVsT0pEVEJIY1RMa0JYS285T2t4el8ySjhBX18xZmE2NjFxcUZPOE9ubS1aMld3V2dsNEktYw?oc=5"
         },
         {
-          "title": "美光科技(MU)股票12月3日盘中上涨4.00%：关键驱动因素揭晓 - TradingKey",
+          "title": "科磊(KLAC)股票12月3日盘中上涨3.44%：原因全解读 - TradingKey",
           "source": "TradingKey",
-          "time": "Thu, 03 Dec 2026 15:18",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1ZGTjhSaWxSN3F0RWhkbHdZci15NklxbWlJUU1JVXlJNlVzTXdwOV9KMnZXZUxmZnFPdkJybjhiOFRUY1lvTmlLYlo5MVBPcW8zdWhHUUZUTkl6ZERYeElCcXV1MHlRWXFMU1dnblduaXJhQWVNNklMZmhuSVhvYmE2Z2Q4Y1BsSFljWkNrLVNEcGc?oc=5"
+          "time": "Thu, 03 Dec 2026 15:16",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUGFuMFZFcG9URGFCeF9lbmVqV2NwSXZNSGFyblNuR3dqS2JWckVkYk9Eek1udWlhVmlhc2pHcllTYXp1dmJYNzdVTzBSTjhBQ1RjSzhIMnhIMTF0c2tVZ3ZDYlNJNW1SUFF4c2dlRjdBN0ZVWHFGOVNDNzcxbXQyYWxUa0lVZFRoS3BEZXgyVXN2bHdCS0E?oc=5"
         },
         {
-          "title": "拉姆研究(LRCX)股票12月3日盘中上涨3.41%：真相来了 - TradingKey",
-          "source": "TradingKey",
-          "time": "Thu, 03 Dec 2026 15:17",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT1VNMGVuR0VNMFJNbjJlZHJXV1BjaVhqUlM1SHJuRnVUREJmcmhPc0FndlpmcjlJSEZkMThJSVRJVTZJWnBDZXlqWWxhZVhyWF8zV3Vkd3hVbWlHekc1RkxfWnpSRWlzWURNb3hNOU1QYVFMb1hxMTJQMWJ3dlBVQkQzRG5tYktSRjlEeXZFM2tySndLeUE?oc=5"
-        },
-        {
-          "title": "Michael Burry Takes a Bearish Position on Apple, One of the Market’s “Generals.” Here’s What Its Buyback Shows - TIKR.com",
-          "source": "TIKR.com",
-          "time": "Wed, 02 Dec 2026 22:07",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU3dXTkJJeExjeTA3QktHU1o2bGNDaURjV3hWRjRyUWt4MzVfWTJ4LWROX1NLQUZuMDBLOGpiaGhFbk85M0M2blhPZTA5ZVRoTVp2dzFMMDBJaGRIMUZoVDhPeXdnLVZ1RkttRkZzTVE1OW9jMVZUWHNYdmwzUmc2Wl9ZNHRydE1ONUNTMWJseXl2YTlUdE5ndGxLREdlamkzckM3ODNzSmxiWl91RmtHVEJOVTZ2U2tyX3c?oc=5"
-        },
-        {
-          "title": "苹果是巴菲特最成功的投资之一，解析这笔投资的独到之处 - 新浪财经_金融信息服务商",
-          "source": "新浪财经_金融信息服务商",
-          "time": "Fri, 04 Dec 2026 10:56",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXkxZlAxblJnUDJodEpFNDRyVkdoaUNpVzVYT3RSbHFKdUxjZ2pLY3k5bzExMnRZM2ViN1VhNlUtaERJQlFzdjFlR085dDNQYWhUaThlekVXVlFqd2FVbnoyZTVKYmJZYnVucjdmOWgyMHlTd0tsR2oyU05VU2V0YVhjTzhsU1JOSmc?oc=5"
+          "title": "突发新闻：随着参议院听证会临近，特朗普表态支持，英伟达股价下跌 - Moomoo",
+          "source": "Moomoo",
+          "time": "Wed, 02 Dec 2026 19:43",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGVULWE3SDh0cHVCZjRQTk5OS1hUcWhQd1dmVHh4cndzRU96TzRYSVZ2ZWFTUzZqYW1XMjVqcGxZa1ZpUTZHTUlSbTV6QmM4cGs3MDk2TVBhRTN0S2hqU1IwbGlGNnBjTlNFbGpXVDU0UTM3djZFeGFQemh3T3NHYTR0dlVYZGRFSU1IUWY2TkhZWmtKQ1JuU05hSS1qVXZJWnVYMnFnU3dENUZzTDBoeWVleWUxN1pzYjFna2Jwb2U?oc=5"
         }
       ]
     },
@@ -2756,8 +2766,8 @@
       "price": 450.0,
       "open": 457.95,
       "high": 459.16,
-      "low": 446.2,
-      "volume": 27915997,
+      "low": 446.13,
+      "volume": 28161900,
       "change": -17.11,
       "changePct": -3.66,
       "history": [
@@ -2835,14 +2845,14 @@
         {
           "title": "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up? - TIKR.com",
           "source": "TIKR.com",
-          "time": "Thu, 03 Dec 2026 23:37",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVm4xLWFBMHl0WUUwN2RneXVyb1E1a0stWUJNb1BReWp5VWNObk9MTVJqYVc5N2NocXpSMExtMDN4VnJyQmZCZ1FDR2M3X3JiSEpyNGx3U1RvTHBNUEFudHBSOUd4SnJIS3dfWWxkS2FVdG83Wkl2LUZ5T2trQldrM2ZVd0h1SkEtVk1XUmh1djI2WXNzcTBZUU5Xcw?oc=5"
+          "time": "Thu, 03 Dec 2026 23:04",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOW8yREp5UGlGaWIxem0zcllSR2dMNjRYSDF3ZmFMcjBfWGFJVjhZRndHZnJkdm1FVkRtREFDd05NZlZDZzMtWGxFVkhxdm1IVFBhOTNxd0w5RGxGZkVtbU5waDg2eTc4dHNNNjZGQlRLQ1BrOXNYX1ljOU5GcGIweTVIODBHakJXc1N1QlZBRmhxOEstNC05TWhyUTZmM2kzMTVrZ1lMLUdiTWFG?oc=5"
         },
         {
-          "title": "Snowflake Inc(SNOW)股票12月4日盘中上涨3.55%：原因全解读 - TradingKey",
-          "source": "TradingKey",
-          "time": "Fri, 04 Dec 2026 19:16",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3JvNnpoUHZCbzZ6X0dIOWhDMmpNMFNIV284Y2RzM3Fwd1VweHVRQi1KekJFbUxkUU1RSnA2MkRiZXRfWVgySHNDUDFHWnhpb3hVQm5qVXRwa0d3LThIcnJrMWtiNlZpdVV3VFRNOFBBNDNUTEd4VmpDTkpfSEpTdURUYmRCaFhFdVdjTlQtdjNjZGlYenc?oc=5"
+          "title": "If OpenAI Shrinks, “Microsoft’s Screwed,” Warns Ed Zitron. OpenAI Now Projects $45 Billion of Cash Burn - TIKR.com",
+          "source": "TIKR.com",
+          "time": "Wed, 02 Dec 2026 18:11",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa1dsMG93Q3dhWjJydl9QR05jS3ZOTzhjUEY3dUFuU09USUo4S0tDc0xhWnNrcW44R0lITXh3OE9lVGQ1TzcxYzREcG5CVmhIYzdCalRPWDB6OUNaY3pHcXVrdWpZS29hUzhYcnlCTlUzcFJ1QUxWa3ROeXVWaHRZTV95NGJrRUxJd1c1dHluSlV1NmM0Z0t1aVVzSFZTdUV0LWtBeWFySlpqdGdLX1Yzb0RYS2pnUTdKMWxzY1phOGhuSTg?oc=5"
         }
       ]
     },
@@ -2855,7 +2865,7 @@
       "open": 289.53,
       "high": 294.42,
       "low": 283.34,
-      "volume": 28487624,
+      "volume": 28694100,
       "change": -6.32,
       "changePct": -2.17,
       "history": [
@@ -2904,13 +2914,13 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 2倍做多GOOGL-Direxion (GGLL)讨论区- 股票评论- 股吧交流社区 - Moomoo\n• 谷歌A股价今日为何下滑？ 提供者 Investing.com - 英为财情 Investing.com\n• 对 2026年、2027年、2028–2030年及以后 Google 股价的预测 - LiteFinance",
+      "summary": "• 对 2026年、2027年、2028–2030年及以后 Google 股价的预测 - LiteFinance\n• 谷歌A股价今日为何下滑？ 提供者 Investing.com - 英为财情 Investing.com\n• 2倍做多GOOGL-Direxion (GGLL)讨论区- 股票评论- 股吧交流社区 - Moomoo",
       "news": [
         {
-          "title": "2倍做多GOOGL-Direxion (GGLL)讨论区- 股票评论- 股吧交流社区 - Moomoo",
-          "source": "Moomoo",
-          "time": "Fri, 04 Dec 2026 02:58",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xLUpCR2Q5bWVzampCUjlwNF9HaDlvU1BBc3FTTXRmVEtwRWRMVldzdjNYV2VCZlZWckV3bzh1NWNSNlBGTW9YM2JOMXhzeDVnNVdDWVlYcUZqMy1VbGtJ?oc=5"
+          "title": "对 2026年、2027年、2028–2030年及以后 Google 股价的预测 - LiteFinance",
+          "source": "LiteFinance",
+          "time": "Sat, 05 Dec 2026 04:36",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQm5MVW5mLUhYZjdZcWpGNmpGNTh6WWcxcjE2MkFSVy02UkdSUzh1VldNTnB6VklRdVFfYTNiWnFHeGJ1YjZrLUNwXzdlQ3pNRExNVm9KakpOVjZkVDFWSVRURGJsajZYZGxRZ1VPZHpSLWVMWExvZnBNdWNoWDJ4RGJoZkM0YVpBNGhPRTZidWVaQQ?oc=5"
         },
         {
           "title": "谷歌A股价今日为何下滑？ 提供者 Investing.com - 英为财情 Investing.com",
@@ -2919,10 +2929,10 @@
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WSjhyNGd0QjctNFd5T2JzQU1iRjh4eXF1Z3V1UTQ4X1ZtdDdzQk0xdEdoQnRCM2VRbndsTnpkVWlvcU1BbkRQcGRkS0VyV0pNTWs1Z1JmVHNiUWdUWjdBaGFGdUdJV2dsNE9nalAtWG9CcFJpSTBB?oc=5"
         },
         {
-          "title": "对 2026年、2027年、2028–2030年及以后 Google 股价的预测 - LiteFinance",
-          "source": "LiteFinance",
-          "time": "Wed, 02 Dec 2026 22:29",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQm5MVW5mLUhYZjdZcWpGNmpGNTh6WWcxcjE2MkFSVy02UkdSUzh1VldNTnB6VklRdVFfYTNiWnFHeGJ1YjZrLUNwXzdlQ3pNRExNVm9KakpOVjZkVDFWSVRURGJsajZYZGxRZ1VPZHpSLWVMWExvZnBNdWNoWDJ4RGJoZkM0YVpBNGhPRTZidWVaQQ?oc=5"
+          "title": "2倍做多GOOGL-Direxion (GGLL)讨论区- 股票评论- 股吧交流社区 - Moomoo",
+          "source": "Moomoo",
+          "time": "Fri, 04 Dec 2026 02:58",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xLUpCR2Q5bWVzampCUjlwNF9HaDlvU1BBc3FTTXRmVEtwRWRMVldzdjNYV2VCZlZWckV3bzh1NWNSNlBGTW9YM2JOMXhzeDVnNVdDWVlYcUZqMy1VbGtJ?oc=5"
         },
         {
           "title": "无所作为的安静勇气：在风暴中持有谷歌如何改变了一切｜长桥证券 - Longbridge",
@@ -2950,10 +2960,10 @@
       "name": "特斯拉 Tesla",
       "market": "美股",
       "price": 410.65,
-      "open": 420.12,
+      "open": 420.31,
       "high": 424.57,
-      "low": 408.36,
-      "volume": 30369847,
+      "low": 408.35,
+      "volume": 31163200,
       "change": -14.11,
       "changePct": -3.32,
       "history": [
@@ -3002,12 +3012,12 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 华尔街押注年末美股再掀“逼空式上涨”！特斯拉、芯片股看涨期权吸金-市场参考 - 金十数据\n• 特斯拉(TSLA.US)与SpaceX加速推进Terafab超级芯片厂，马斯克的物理AI与造芯宏图能争取到多少并购溢价? - 证券之星\n• 特斯拉(TSLA)股票12月4日盘中下跌3.42%：背后推手曝光 - TradingKey",
+      "summary": "• 华尔街押注年末美股再掀“逼空式上涨”！特斯拉、芯片股看涨期权吸金-市场参考 - 金十数据\n• 特斯拉(TSLA.US)与SpaceX加速推进Terafab超级芯片厂，马斯克的物理AI与造芯宏图能争取到多少并购溢价? - 证券之星\n• SpaceX股价下跌2.2% - 新浪财经",
       "news": [
         {
           "title": "华尔街押注年末美股再掀“逼空式上涨”！特斯拉、芯片股看涨期权吸金-市场参考 - 金十数据",
           "source": "金十数据",
-          "time": "Fri, 04 Dec 2026 14:53",
+          "time": "Fri, 04 Dec 2026 22:09",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IemtxczZJQzR5cE5uc1ZFOFo4TFo4R1Fpdlp1eV9wX1BaU1lkOU9JaFlEbk1JOWttWlJ4em5GV2d3cFd6RWRmb19GWHFlc00?oc=5"
         },
         {
@@ -3015,6 +3025,18 @@
           "source": "证券之星",
           "time": "Thu, 03 Dec 2026 10:11",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03YWU4LWNsUEh0Q01wbXlNTVRWeGl3elFGUE01US1UczUyUmFWMXVtN29MQ3gyMmxFcXF6a1BydWxKeldmY3NFdmVsY2ZuSGIxRm1OUlNGc0pJVkYwTU1PeU10ckQ?oc=5"
+        },
+        {
+          "title": "SpaceX股价下跌2.2% - 新浪财经",
+          "source": "新浪财经",
+          "time": "Fri, 04 Dec 2026 14:43",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WODNlWXAzRl81bXVYSGpfNEtHeHUwTHB2aDZBX3dzWWpRdGY2OWN0OVF1YjNLVmVTQTdCLWN4Y1N2UjVtNWdkT00yYnl4cXNEaXcyMGlGd0t1cVJiTFk3dFNqYTFWZHhrUHBJSWU4bWxXVTUwak9GWQ?oc=5"
+        },
+        {
+          "title": "特斯拉估值高企，SpaceX合并交易恐面临溢价风险 港美股资讯 - 华盛通",
+          "source": "华盛通",
+          "time": "Thu, 03 Dec 2026 12:50",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qd05vUUl0eWJXTFdRQmVXaUdvbzMxYU0wRXNYdElfQmZzYmh4Q1ZRVWlmWFFXX1NkOFlldUs3bVgwenFMR3JtaDE3emRLcVhJMEFyV1c2dnFwR3AwM012eXRR?oc=5"
         },
         {
           "title": "特斯拉(TSLA)股票12月4日盘中下跌3.42%：背后推手曝光 - TradingKey",
@@ -3027,18 +3049,6 @@
           "source": "TIKR.com",
           "time": "Fri, 04 Dec 2026 17:48",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORDdGUlVmem1XbFo5cW5yZFQ0RXFqX2c0RXJoZkpZakNtRml1ekVPczhQS3JzR1lnTmFfYUZSSzI0N09ScWpYR3Y3UjRfV1pWQ1B1UF8xMDdEeWh6Z182LXdFS2czck5xQlFTX0FLc3BUVTJCbE1PdFpoY1NmNUNjblBEdUtNcXFyLVZ3cl9OOUNDaWg3TE1Uck42NDlRSW9FaHVCUVFmUy1CdUsxTlNr?oc=5"
-        },
-        {
-          "title": "特斯拉估值高企，SpaceX合并交易恐面临溢价风险-市场参考 - 金十数据",
-          "source": "金十数据",
-          "time": "Thu, 03 Dec 2026 13:30",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IYVQ5cHBfT3ZlT2lFZWd5S2QyU0p4TjlrQkRWSGNTZlJMeWRFRXVCazB1X215cWQ2WkFqM0MzQXBVaS1mckIxTUFOMkZscVk?oc=5"
-        },
-        {
-          "title": "Tesla Soars 12% in a Week as CLSA Says It and SpaceX Are “Speeding Towards a Merger” - TIKR.com",
-          "source": "TIKR.com",
-          "time": "Thu, 03 Dec 2026 18:33",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUGF6Y3p1N05HY3FrN3JhZFVhTzRnMlppYTBkVU9YLWxZcm16RVRiQkFJallxY2J1UUcyVXE3NUlnQjVWa2ZsNXdBTHlZX2EwUFF4WDcyc2ZHTlBSdWRhZW02V1g2NHh0LXdlMWtNTEhzYzBVdmF4dkQwMlQ4d1FVdXZJM1QzZFhfUk5iSlluVDdQU2J2YTI1aWs2b1JDZkZyVEtxSjlYdEFjRTlIV1VZ?oc=5"
         }
       ]
     },
@@ -3048,10 +3058,10 @@
       "name": "亚马逊 Amazon",
       "market": "美股",
       "price": 254.52,
-      "open": 255.74,
-      "high": 259.42,
+      "open": 255.93,
+      "high": 259.43,
       "low": 252.33,
-      "volume": 37485399,
+      "volume": 37632700,
       "change": -4.26,
       "changePct": -1.65,
       "history": [
@@ -3100,8 +3110,45 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "今日暂无重大异动快讯。",
-      "news": []
+      "summary": "• 期权研究 #1 | AMZN看涨期权——风险与收益分析 - Moomoo\n• 亚马逊(AMZN.US)与英伟达(NVDA.US)争夺AI开发者市场 中国开放模型影响力上升 - AAstocks\n• AI投资热潮掀起史无前例融资潮！亚马逊(AMZN.US)130亿美元可转债发行创纪录科技巨头加速筹集资金提供者智通财经 - 英为财情 Investing.com",
+      "news": [
+        {
+          "title": "期权研究 #1 | AMZN看涨期权——风险与收益分析 - Moomoo",
+          "source": "Moomoo",
+          "time": "Fri, 04 Dec 2026 10:58",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSWIxSEhqZWF6RFlpbFlZcXdPVG81NXMwd2JqS2xFTGJEUm82a2VhdkdOQUh5NC00Q3NtbHRILVkxb3lxZ1hYZ3h0aGlrTzNVRG1DblRtd1ZnNWo1M1gwc0t5MDh0eXNrd1F6VElIazlYbmdJRWhzd1dtazVTLVZmbXVZVmFXdjBaRFlHTks2TFhMd1lfTWRybWwzdkFvS3VhWWs5SERPOGFTbUE4Q1FmN0xCNVJvUQ?oc=5"
+        },
+        {
+          "title": "亚马逊(AMZN.US)与英伟达(NVDA.US)争夺AI开发者市场 中国开放模型影响力上升 - AAstocks",
+          "source": "AAstocks",
+          "time": "Fri, 04 Dec 2026 02:59",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GZlM0VVJDMnoxcDBlVTlRMDNlb2s0UHRWdGFnTWhsY3FURThHcV93T1I4ZXVTakYwVWRoXzlmQWxIbTZiTHUtbHZ2VXBhdGs1QkU2S3J3TGNzYXdrcUxaalRYcW1rU2ZiWURNUzdqWGJDbV93OVpGaUR3SXM?oc=5"
+        },
+        {
+          "title": "AI投资热潮掀起史无前例融资潮！亚马逊(AMZN.US)130亿美元可转债发行创纪录科技巨头加速筹集资金提供者智通财经 - 英为财情 Investing.com",
+          "source": "英为财情 Investing.com",
+          "time": "Wed, 02 Dec 2026 22:00",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYNk4yUEFuTnRwa2pLYWdpOGRIdkVkU09DbjQyY0lPaS1iSFhtdzgzRVZKVVBwUW52QnIzemtpRzVfbjBvMkU5cDlqS3FMRG9aTFozeklSVWdsVTRTeGNRd3RNN2VrcXNGM2FnMVhZc1g?oc=5"
+        },
+        {
+          "title": "亚马逊与蓝色起源签署120次发射合同，部署超5000颗卫星 - 新浪财经",
+          "source": "新浪财经",
+          "time": "Thu, 03 Dec 2026 10:57",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aaHJ0M0oybUhuLThGUXBjVGliSjJlS2hadjctQXNDTVU4NGNYU29qQXBVeW9mM0pvQTVZaldJRzBMWE1hZEtqeWRaWXAyVzJ4cHV6aE9CcTlOQXZGTnY4SzkzZzkyaUZvVTlCc3JYMEZyWVdDY3F2U1VXSEE?oc=5"
+        },
+        {
+          "title": "亚马逊发130亿可转债，科技巨头股权融资规模逼近4860亿美元 - 富途牛牛",
+          "source": "富途牛牛",
+          "time": "Thu, 03 Dec 2026 00:44",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUnZqbGpWLUtIUlVfdEdQZC1XandINkRpbVZ4eUFOQV90SjRFdnpoZDR1bGtrdHpBeW9fUjZmVWNhM2RuamYwQUdET2FQZWhjRWdrTWNmakdrZU4wMmpzX3RIUkY2X2xtdE93T0pjWkNCeDRoeE80dV9tcXlxazB6bkhWNzdIYlo3VlFGMFEtelhyMHhjNWZCLUxRcG1LcTR3OGtiZVRTbzI3dw?oc=5"
+        },
+        {
+          "title": "白线日报｜Amazon 发行 130 亿美元可转债，Marvell 收入增长 52% - 吴说",
+          "source": "吴说",
+          "time": "Wed, 02 Dec 2026 11:45",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHRPblYyZ2VQQUpzaU4wanFoa01FU0hDSW9WQWxJTk0wc2xJMlN2NWE2Z1V4enNPSXkwa1NDOUdTNFRxd2FxSXFMWG50UGR3eXotOWZhTV9LWWF2SkM5Qld3ZGF2Z1NPMXNVUnZucGllVE1CanN4QzFhUkpUUjB5YWt4a0JvemVuRkpQYnZ2Wk9ZdkYzUXktVEJFOEV5UDBHSDRPNC1NdmlxZ3NpSVA1aQ?oc=5"
+        }
+      ]
     },
     {
       "symbol": "TSM",
@@ -3112,7 +3159,7 @@
       "open": 360.42,
       "high": 363.93,
       "low": 356.34,
-      "volume": 13765822,
+      "volume": 13904500,
       "change": -17.64,
       "changePct": -4.69,
       "history": [
@@ -3161,19 +3208,31 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• Does TSMC Have “One of the Best Moats of All Time”? Its Gross Margin Is the Test - TIKR.com\n• TSM 261204 275.00C(TSM261204C275000)股票期权和价格 - Moomoo\n• TSM 261204 277.50C(TSM261204C277500)股票期权和价格 - Moomoo",
+      "summary": "• 2倍做多TSM ETF-Direxion(TSMX)股价、新闻、报价和图表 - Moomoo\n• 台积电(TSM)股票12月4日开盘下跌3.61%：原因全解读 - TradingKey\n• 台积电 (TSM)讨论区- 股票评论- 股吧交流社区 - Moomoo",
       "news": [
+        {
+          "title": "2倍做多TSM ETF-Direxion(TSMX)股价、新闻、报价和图表 - Moomoo",
+          "source": "Moomoo",
+          "time": "Sat, 05 Dec 2026 07:04",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GLWFhZGI1d2szeTkzSWltMGMxYmE2QzlmR1NHNXk2S0NNOUU4T0VmSUFkMWpMcFREYTdpM1NjM3JJR2NCRWprV2cyUE5BcG1mZHc?oc=5"
+        },
+        {
+          "title": "台积电(TSM)股票12月4日开盘下跌3.61%：原因全解读 - TradingKey",
+          "source": "TradingKey",
+          "time": "Fri, 04 Dec 2026 14:49",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ3ZpS3d4NnFHbHhSeTBfVlQ4dl9iazEwTVRjeVExR29teEFsVjAyOFdCSHF1cTh4R0RfcTB3N1dfZDRlRDM1Y1piaEJRakhuT1dMbnJhMjBJVUlZRENBcEZjZnFBMEoyV1BfckVxTWRwYUtNV2Y1ak1xbzhJd3kyc1drd0FSSEhDdnFWUDlxRGNTSlBw?oc=5"
+        },
+        {
+          "title": "台积电 (TSM)讨论区- 股票评论- 股吧交流社区 - Moomoo",
+          "source": "Moomoo",
+          "time": "Fri, 04 Dec 2026 23:13",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04aUV4Rm1qV0JWZ3AtTWEtMUFkUDZRNG8zMTJNZnhGS1gxYTV5bUFKVVFnYlZWMkRFa2trbkp3eEFLWHpUWTJIamVsbnlvSF96NmRUZk1HMnUwMHlDTjZn?oc=5"
+        },
         {
           "title": "Does TSMC Have “One of the Best Moats of All Time”? Its Gross Margin Is the Test - TIKR.com",
           "source": "TIKR.com",
           "time": "Thu, 03 Dec 2026 00:11",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejg0U09KLVRCcGZrV21Ca21XYkx5d1JFZGFqelItcTNUb2p2clNNRklGaWI4S1Y2VGRlc0RyekFLallDSjQ0aC1mZFVCMjlxU2hEdkpKMjJPMm9sYUoxX2lCOHkwVF9RYmlkMVkwZk1wWXc1dk1uQ1BZc2Z6am1ORGFTdGQ0aUxpWmp3bWpmNzZOWEprSmpYRE4tVGpRcUZkQV85MlZieUp4Zw?oc=5"
-        },
-        {
-          "title": "TSM 261204 275.00C(TSM261204C275000)股票期权和价格 - Moomoo",
-          "source": "Moomoo",
-          "time": "Thu, 03 Dec 2026 21:14",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ET0dMLWhvYXBzdU9uc2wtbFhWb2pfSHdfZlhLcUdnM1JLcWNXbTNGdkUybkJPZnI3SGp2ejFlT0dhTjFpSUdMSU9VX0FaWDBxeW53VGJ5MXl2ck1jX21SYUNIcHhHZw?oc=5"
         },
         {
           "title": "TSM 261204 277.50C(TSM261204C277500)股票期权和价格 - Moomoo",
@@ -3186,12 +3245,6 @@
           "source": "blockchain.news",
           "time": "Fri, 04 Dec 2026 08:24",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT21wc2o4S2FNWkVJdU1YaHhtbjBZLVhhRWdMc0hDUDlpZnNHVDRPbTZBUWpiRWY2TXp1N2ZCa2hSUWkzREFVZTVjQl85aVBUVUoyQ2tPNlVUdkVmLVZOaWI2cWhpbWlZSGUzbmRsaXpvU19lWkFSckVIWlhlZFd3Z2RyUlZIVnVYZDRJRnN4c2ZZYnprcVJF?oc=5"
-        },
-        {
-          "title": "Arm Holdings (ARM) 股票价格预测：$166.85 测试支撑位，Q2 营收增长和分析师目标价位展现更长远的前景 - blockchain.news",
-          "source": "blockchain.news",
-          "time": "Fri, 04 Dec 2026 08:25",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX29GT2x3RGZtbXpQczM5X1U2MVFwSl8yT2JHUklvUXRxT1JhcUYwdzBEQmFQVTZiWjNCcTVFMzhRQkRidnNMTTExVjlYc2JKNHpNMzVXRUJxbUlsNGFyWEZZY203MTBld2VVb2ZwV1NDVENlWTJOTTBvV3JGa2lZY0w3TnhKdkVPRXJyUDNxMEVsdDk2OFkwWF85bw?oc=5"
         }
       ]
     },
@@ -3201,10 +3254,10 @@
       "name": "阿斯麦 ASML",
       "market": "欧亚",
       "price": 1323.35,
-      "open": 1347.47,
-      "high": 1348.82,
-      "low": 1318.23,
-      "volume": 1985351,
+      "open": 1348.06,
+      "high": 1348.86,
+      "low": 1318.22,
+      "volume": 1986800,
       "change": -44.87,
       "changePct": -3.28,
       "history": [
@@ -3253,19 +3306,13 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• ASML 261204 1035.00P (ASML261204P1035000) 股票社区和讨论 - Moomoo\n• 阿斯麦(ASML)股票12月3日盘中上涨4.36%：背后推手曝光 - TradingKey\n• ASML 261204 1200.00P(ASML261204P1200000)股票期权和价格 - Moomoo",
+      "summary": "• 阿斯麦(ASML)股票12月4日收盘下跌3.28%：真相来了 - TradingKey\n• ASML 261204 1200.00P(ASML261204P1200000)股票期权和价格 - Moomoo\n• 阿斯麦(ASML)股票12月3日盘中上涨4.36%：背后推手曝光 - TradingKey",
       "news": [
         {
-          "title": "ASML 261204 1035.00P (ASML261204P1035000) 股票社区和讨论 - Moomoo",
-          "source": "Moomoo",
-          "time": "Thu, 03 Dec 2026 14:15",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RTEZLWXBMcFc0R0JiMnhPczB5V3YwUkFtcUMtcjVlVjVvNVd1bzdxcU5ISVcxZ2Q5ZTlodWRiQThwbDZILWxYaWU3Ymo2QXN1aW5pbXljUTlwM0hoZU5keHM2ekp3dnd4R3R3c21DakFpQ1dqTnc?oc=5"
-        },
-        {
-          "title": "阿斯麦(ASML)股票12月3日盘中上涨4.36%：背后推手曝光 - TradingKey",
+          "title": "阿斯麦(ASML)股票12月4日收盘下跌3.28%：真相来了 - TradingKey",
           "source": "TradingKey",
-          "time": "Thu, 03 Dec 2026 16:17",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa1hBc1pRQmZ5QmVoak0zVER4TGwyQUN5VnJDY2NSbWR0UVFzbng3LVBmdFRlWHRVREx5OUx2UUpvY0hrZVloeEpyeFRWSHZsYnZKek5BT1NBakdHcWU4S2FoZVpEbTlxelJsUTBDM2t4dDhSM3YzUDlxd2pNRTZ2V0VaLTY5RkZNSm9ZVjRoS194WjBhc2c?oc=5"
+          "time": "Fri, 04 Dec 2026 21:16",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2NOai1STHdWdnVyaUlfMkpvNllFZ0tWa2xraW13TkRZM2JQZExZaGcwRWZCbGl5MWUzNS02ZkxCNXU1ZTNVcXlQdXk1Rl9wVHhYSW9uYmpNWGhyd2RFanZjOUNDTUxoV2Q2clNpUnRBZk9wUUxaMVdxVzNscTNBaVE0cllYTkh2bGxfRk9xVVFmU1NKT2c?oc=5"
         },
         {
           "title": "ASML 261204 1200.00P(ASML261204P1200000)股票期权和价格 - Moomoo",
@@ -3274,16 +3321,28 @@
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rS2RoLU81clRfcU9LQlFzNElaMnNEMDVQN1I4RHY5YzM0eV9kVjNlRTd6UmJuNEJ6T2RaYUpEbTI5OTlKRWRET0EyQmZWWC1pT1FMT1pkdTZOTUpSR2pYTnpLbF82WFN3?oc=5"
         },
         {
+          "title": "阿斯麦(ASML)股票12月3日盘中上涨4.36%：背后推手曝光 - TradingKey",
+          "source": "TradingKey",
+          "time": "Thu, 03 Dec 2026 16:17",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa1hBc1pRQmZ5QmVoak0zVER4TGwyQUN5VnJDY2NSbWR0UVFzbng3LVBmdFRlWHRVREx5OUx2UUpvY0hrZVloeEpyeFRWSHZsYnZKek5BT1NBakdHcWU4S2FoZVpEbTlxelJsUTBDM2t4dDhSM3YzUDlxd2pNRTZ2V0VaLTY5RkZNSm9ZVjRoS194WjBhc2c?oc=5"
+        },
+        {
           "title": "Terafab拟向阿斯麦订购400亿美元设备！ASML股价反弹 2%，最高看涨至1,500美元 - TradingKey",
           "source": "TradingKey",
           "time": "Wed, 02 Dec 2026 14:20",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVXk5bUpyVFl1LXJkMUkzN2lhT1BZSHFpVi13OGk4bnE2SzdsamJHWmJEZ3hYRHE2YlpHNFh3S3ROQTR6S1Rpcy1ZS0Z2UVZVVnlmRTFiOGZsZlpEMWxRdk9DdnlEM3o1Mi14SDkwQ0psWm1vLUt3S2gzUGZBcmVpZlRDUWdPeEN1bEdSRDkzRlo0aUl0WGhvN3hlSHpiYmVGTXNJRXk1MFBnYlI5Y3hxSHIyQ1ZJNHEwbmpF?oc=5"
         },
         {
-          "title": "ASML 261204 1550.00P(ASML261204P1550000)股票期权和价格 - Moomoo",
+          "title": "摩根大通2027年首选股：芯片设备制造商被视为避风港 提供者 Investing.com - 英为财情 Investing.com",
+          "source": "英为财情 Investing.com",
+          "time": "Thu, 03 Dec 2026 12:51",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NdzI5LWFsWGN0TEdRb3lEN3NQejFvblNUeUhFcVNXd0Q2QzhfRWlwZGE4cHA1OS1JaEJtUnUtQVFiX0hZRG9CQ3Q2NXBmMi1QcUlYTXZRQ24tZVVfUm5DMlY5bkh5MUpTYWVmQmVabS0?oc=5"
+        },
+        {
+          "title": "ASML 261204 1855.00C (ASML261204C1855000) 股票社区和讨论 - Moomoo",
           "source": "Moomoo",
-          "time": "Thu, 03 Dec 2026 01:30",
-          "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQeUhUaUdHODhVSWoxLVJkX0Y1aXc5NzBtbktCa1V3RUxKdzVZRG9meXpHRnEwTmM2NW9UVVNhWGk3bzJDNU5TeVF2b2o0NGFGWW1tUWV2RkVOSlVFZ1BrZER4T2pqcklBQjFOeFl1YVIwNVU3b2FvV2R0NEtma3NPbC1HQ2Rmc3RQZC1fX0tRejVTTkdZVTJCck5HaG1EbHVqeUVESEhwUjlkWjJTdk1ZV3BWRlcydXJLTGtubGRxX1lCSGg1TDNTbVhUa3kzS2MzUGJpWEQ0OGZ4X0gtMmJ5bU5vZU5lUWNucjR5eFRVdlBNZWpPcG0tMmRLUENEanphaGpXWFJsZHAwU1hNZnpHNlNGX2RjVlJuYmJVMHN0dWZrazJkZTdOU0M3THRPRXZVMW5ya19SRVhQblZHbm5keENOWl82dnRmbDBiSm9mZUE2M2NUM3lhZFlLWFJZZ0NybVUzNDFrU1FrME14TnVSVjRWcWVjeER0N1JRanlZWVZ0enllUEJrcUdWQlJuV3NTZ1lNVVBCVTRyNW1CLWx4ekRCbFFTYXpPRmFZ?oc=5"
+          "time": "Thu, 03 Dec 2026 21:19",
+          "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQVXI3Mjk2ZzNWUnp0VjU1Sm5YZm9WYzNQVzJDOTdacW1NallEc3BvWXVxeDJmRlZnNmltcEJRWjJHOE9HTzlKVWhjZlQzMGltbXd5ZzdrSEp3ZExiTkF0c0EzM2c0dmExZl83bFFCOGVQWXRZT1ZnWVYyME8waFlnVDNMRW1mc2ZOMlRiLTl4bVlsNi1idFUwTjROT3YwVzF5cVhOZXFKYi0wUy1ydm1iemRMSVZTQlA3cWROMktucThuQzlCSVBvRWxNdWNRckkxN05tVElWOHlBaFprbVNheC1iNFVydzRneWRUdlhwU1ZaOXVTV2JFMC1JcE9sMGRVZnBSbG1TYzlublVxLWlCQ2JleEpVSmg0dGhfbm9tdkNlc05QT0N3Rlo5RUZTWDllMFVBRjhGamM0azJld0hsUUh3V0psbzdiUG94aHRJLUV6XzQtNUh0YkVMRm1WMWVUQTE4MHBPOURzTHBWVGJES1AzMzg3eE1NSEswUXpYZTB6Z1VvV25WMk1vODF5VlFqLXZlV2ZxR2FwcFM1NTlTWklaRjZjb1l1bDUzRjdKbWlGWFJSYlZ4MA?oc=5"
         }
       ]
     },
@@ -3296,7 +3355,7 @@
       "open": 216.5,
       "high": 219.15,
       "low": 216.5,
-      "volume": 278242,
+      "volume": 278300,
       "change": 5.12,
       "changePct": 2.41,
       "history": [
@@ -3345,14 +3404,8 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "summary": "• 满大街都是老车 美国平均车龄已达13年！丰田：我们卖平价车的机会来临 - 新浪财经\n• 丰田(7203.JP)拟五年内将现金储备减半并提高股东回报 - AAstocks\n• 比亚迪丰田电动车公司变更法定代表人 - 新浪财经",
+      "summary": "• 丰田(7203.JP)拟五年内将现金储备减半并提高股东回报 - AAstocks\n• 满大街都是老车 美国平均车龄已达13年！丰田：我们卖平价车的机会来临 - 新浪财经\n• Ford Sinks 5% on Deadly Carbon Monoxide Recall of 704,000 SUVs, Weaker November Sales - TIKR.com",
       "news": [
-        {
-          "title": "满大街都是老车 美国平均车龄已达13年！丰田：我们卖平价车的机会来临 - 新浪财经",
-          "source": "新浪财经",
-          "time": "Fri, 04 Dec 2026 00:22",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uVDlSV0w2cGdBRTROWWFaeWVydkVrdms0QnFJRUlLR0NYS1RibUgyVXFjVXo5TnR5clVhSFVKQ0EzbnlRTGVZaXUtMFQwdUFRTDZvUUNxTWpISHBkMU91a09pdlBCbGFmU0hHOEFRUzVFYWtrR1dpZEtVTzY?oc=5"
-        },
         {
           "title": "丰田(7203.JP)拟五年内将现金储备减半并提高股东回报 - AAstocks",
           "source": "AAstocks",
@@ -3360,10 +3413,10 @@
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uZWRHRlRLZ0tKaXV1a1hZQnN3U0N0bGxrZGlpb2w1dkpaZlV6XzZ6QnBoNzlkclZyV3E5b1E0aXdNaFJxb3doc2JVdjFRR0FnWUxmeVZZNnJGOHM5UXFUWFRweDQzeURZMHd0Z1ViVWV3T0ZoWTE3dFJXbUo?oc=5"
         },
         {
-          "title": "比亚迪丰田电动车公司变更法定代表人 - 新浪财经",
+          "title": "满大街都是老车 美国平均车龄已达13年！丰田：我们卖平价车的机会来临 - 新浪财经",
           "source": "新浪财经",
-          "time": "Thu, 03 Dec 2026 08:10",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQXZXMHdpWGpRN2NHRWhtQ1Nad3B2SVpMcjJKUU9DRFQ0eFZlNUJxQ1o2YkhQM1daZTZHSWJQaV8wR1NhcDkzR1VtNktuRTI0REdxUkhDMFlWNjFlM0pHenpHVDJpdkkzQ1dGNkNvanY1VWFmVm4wUHRhNXdYbF9PNzRrWUdfYTA?oc=5"
+          "time": "Fri, 04 Dec 2026 00:18",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBISGlIVi1NMjlTX0d5NlpMbDVOSERFZ3M2QkZLeDV5S29PanV4bkRYZ3doTWExYWktQ2VhLW1SeGdEcGZEY0FneHFXSE5PVG92UWFseXI4SFZyemNpbk5LanRkeXZFcFlQcTluWkEwbXhYUURRNVI4Mm92ck5QY1k?oc=5"
         },
         {
           "title": "Ford Sinks 5% on Deadly Carbon Monoxide Recall of 704,000 SUVs, Weaker November Sales - TIKR.com",
@@ -3372,16 +3425,22 @@
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjdySkw3NHhaRzN0endfQi1wc2Uxa1NheVJBREZSMWlYdzQ5Y0VtcGxCTDJ0V2REXy1OUWt3UWJOZUFCR3FpdkpZUVdNZGY0U1ZBeUVIbWZPNUd0MG5FaXhPYnhFTG5MemYwMU9Ra0JBM3Z3U0QtTWFXWGU1aUVDNlRCME02b1Nsb2VoRVZ2UXJObXVrVkxGOTBaZW55eW5PSi1KRng4X3NWNV9YaTJlVw?oc=5"
         },
         {
+          "title": "比亚迪丰田电动车公司变更法定代表人 - 新浪财经",
+          "source": "新浪财经",
+          "time": "Thu, 03 Dec 2026 08:10",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQXZXMHdpWGpRN2NHRWhtQ1Nad3B2SVpMcjJKUU9DRFQ0eFZlNUJxQ1o2YkhQM1daZTZHSWJQaV8wR1NhcDkzR1VtNktuRTI0REdxUkhDMFlWNjFlM0pHenpHVDJpdkkzQ1dGNkNvanY1VWFmVm4wUHRhNXdYbF9PNzRrWUdfYTA?oc=5"
+        },
+        {
           "title": "消息称联发科技-电装合作舱驾一体车用芯片商业化前途未卜，丰田态度成关键 - 新浪财经",
           "source": "新浪财经",
           "time": "Thu, 03 Dec 2026 09:18",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WNnBGT2lPWXRTaEdBR2REQ0Z5WnNIR1NpZDhEMDM2Q1V6VzRRQ2lRUnZWT1czbmc4ckdaVkxTUzBrN2YxUVhPRmtzVnNXaDNOdlBRMUcxMGlpaDhESGRNUWZvWGVIcU1MV0l3cTJiSHAtY2o1dTVhbk1hRC0?oc=5"
         },
         {
-          "title": "谁能想到，日系车靠对华“逆进口”自救 - 新浪财经",
-          "source": "新浪财经",
-          "time": "Fri, 04 Dec 2026 01:02",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CcXR3d1RObmFKM0U0cnFUMEFtUzJWZndxWGFYYW9QZmtCZk8yUEQzU21SdGxmd0tJV3RBSmFpTDNEUHNpR2Z3VWE1ODFaZTgyMHMtOEJsV091a2VTV3hhcWd2Q2RFb2xfVmczMXZTU1pycXdBWlRyTw?oc=5"
+          "title": "特斯拉上海工厂要卖？别慌，只是资产运营方式变了|上汽集团|特斯拉_新浪新闻 - 新浪网",
+          "source": "新浪网",
+          "time": "Fri, 04 Dec 2026 02:53",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3Uy1SdklZaUtyMXgwWUluc2ZWWE1zVFlsQXJ4azFUU29nUGl6VE9kb2xQYWZZVnRZLVBwUGdXd0hTZlgyYlJUY2NpZU1pcE5Xb09iSVZlMlg4N2xTTFY1M21kMA?oc=5"
         }
       ]
     }
