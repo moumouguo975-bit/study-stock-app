@@ -211,6 +211,7 @@ jobs:
                   private Equalizer equalizer;
                   private BassBoost bassBoost;
                   private boolean isPrepared = false;
+                  public static String lastError = "";
                   private final Random rng = new Random();
 
                   @Override
@@ -311,6 +312,7 @@ jobs:
                   public synchronized void playIndex(int idx) {
                       if (paths.isEmpty() || idx < 0 || idx >= paths.size()) return;
                       currentIndex = idx;
+                      lastError = "";
                       String source = paths.get(idx);
                       String title = getCurrentTitle();
                       releasePlayer();
@@ -337,12 +339,18 @@ jobs:
                           }
                           player.setOnPreparedListener(mp -> {
                               isPrepared = true;
+                              lastError = "";
                               attachAudioEffects(mp.getAudioSessionId());
                               applySpeed(playSpeed);
                               mp.start();
                               updateNotification(title, "正在后台流畅播放");
                           });
-                          player.setOnErrorListener((mp, what, extra) -> true);
+                          player.setOnErrorListener((mp, what, extra) -> {
+                              isPrepared = false;
+                              lastError = "MediaPlayer error " + what + "/" + extra + " @" + System.currentTimeMillis();
+                              updateNotification(title, "播放源异常，可切换完整源");
+                              return true;
+                          });
                           player.setOnCompletionListener(mp -> {
                               if (paths.isEmpty()) return;
                               int next = currentIndex;
@@ -552,13 +560,16 @@ jobs:
                   }
 
                   private Locale mapLangToLocale(String lang) {
-                      if ("en".equals(lang)) return Locale.US;
-                      if ("ja".equals(lang)) return Locale.JAPAN;
-                      if ("ko".equals(lang)) return Locale.KOREA;
-                      if ("fr".equals(lang)) return Locale.FRANCE;
-                      if ("de".equals(lang)) return Locale.GERMANY;
-                      if ("es".equals(lang)) return new Locale("es");
-                      if ("ru".equals(lang)) return new Locale("ru");
+                      if (lang == null) return Locale.SIMPLIFIED_CHINESE;
+                      String lower = lang.toLowerCase(Locale.ROOT);
+                      if (lower.equals("en-gb") || lower.equals("en_gb") || lower.equals("uk")) return Locale.UK;
+                      if (lower.equals("en") || lower.startsWith("en-us") || lower.startsWith("en_us")) return Locale.US;
+                      if (lower.startsWith("ja")) return Locale.JAPAN;
+                      if (lower.startsWith("ko")) return Locale.KOREA;
+                      if (lower.startsWith("fr")) return Locale.FRANCE;
+                      if (lower.startsWith("de")) return Locale.GERMANY;
+                      if (lower.startsWith("es")) return new Locale("es");
+                      if (lower.startsWith("ru")) return new Locale("ru");
                       return Locale.SIMPLIFIED_CHINESE;
                   }
 
@@ -725,6 +736,7 @@ jobs:
                       ret.put("index", MusicService.currentIndex);
                       ret.put("title", MusicService.instance != null ? MusicService.instance.getCurrentTitle() : "");
                       ret.put("format", MusicService.instance != null ? MusicService.instance.getCurrentFormat() : "AUDIO");
+                      ret.put("lastError", MusicService.lastError != null ? MusicService.lastError : "");
                       call.resolve(ret);
                   }
 

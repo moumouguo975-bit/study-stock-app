@@ -31,7 +31,14 @@ export function fileBlobToBase64(file) {
   });
 }
 
-// 自动将高清大图压缩到 820KB 以内，确保 100% 通过免费网页 OCR 1MB 限制
+function sniffBase64Mime(cleanB64) {
+  if (cleanB64.startsWith('iVBOR')) return 'image/png';
+  if (cleanB64.startsWith('UklGR')) return 'image/webp';
+  if (cleanB64.startsWith('R0lGOD')) return 'image/gif';
+  return 'image/jpeg';
+}
+
+// 自动将高清大图压缩到 820KB 以内，确保 100% 通过免费网页 OCR 1MB 限制（自动识别 PNG/WebP/JPEG）
 export function compressBase64ForWebOcr(rawBase64, maxBytes = 820 * 1024) {
   return new Promise((resolve) => {
     const clean = String(rawBase64 || '').replace(/^data:[^;]+;base64,/, '');
@@ -69,7 +76,7 @@ export function compressBase64ForWebOcr(rawBase64, maxBytes = 820 * 1024) {
       }
     };
     img.onerror = () => resolve(clean);
-    img.src = `data:image/jpeg;base64,${clean}`;
+    img.src = `data:${sniffBase64Mime(clean)};base64,${clean}`;
   });
 }
 

@@ -1,9 +1,10 @@
 {
   "name": "study-stock-app",
-  "version": "2.0.0",
-  "description": "课表考试闹钟、Umi-OCR资料库、MusicFree插件化音乐与全球股市助手",
+  "version": "3.0.0",
+  "description": "全局毛玻璃学财助手 Pro：WakeUp风格课表、现代提醒番茄钟、MusicFree全曲库音乐、四六级考研双解词典、OCR资料库与实时全球股市",
   "scripts": {
-    "build": "esbuild src/app.js --bundle --outfile=www/app.js --platform=browser"
+    "build": "esbuild src/app.js --bundle --outfile=www/app.js --platform=browser",
+    "preview": "node scripts/dev_preview.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^6.1.2",

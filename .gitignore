@@ -1,0 +1,6 @@
+node_modules/
+android/
+www/app.js
+package-lock.json
+.DS_Store
+GEMINI_TASK.md
