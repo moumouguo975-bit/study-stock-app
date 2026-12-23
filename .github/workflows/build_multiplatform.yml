@@ -1,0 +1,152 @@
+name: Build Desktop (Win/Linux/macOS) & iOS
+
+on:
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - 'data/**'
+      - 'README.md'
+      - '.github/workflows/update_stocks.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    name: Windows (x64 Portable & Setup)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build web bundle
+        run: |
+          npm install
+          npm run build
+      - name: Build Windows Electron packages
+        working-directory: desktop
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+        run: |
+          npm install
+          npm run dist:win
+      - uses: actions/upload-artifact@v4
+        with:
+          name: StudyStockApp-Windows-x64
+          path: |
+            desktop/dist/StudyStockApp-Windows-x64-Portable.exe
+            desktop/dist/StudyStockApp-Windows-x64-Setup.exe
+      - name: Upload Windows binaries to Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: pwsh
+        run: |
+          gh release view v3.0.0 *> $null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create v3.0.0 --title "学财助手 Pro v3.0.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest
+          }
+          gh release upload v3.0.0 desktop/dist/StudyStockApp-Windows-x64-Portable.exe desktop/dist/StudyStockApp-Windows-x64-Setup.exe --clobber
+
+  build-linux:
+    name: Linux (AppImage & Debian .deb)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build web bundle
+        run: |
+          npm install
+          npm run build
+      - name: Build Linux Electron packages
+        working-directory: desktop
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+        run: |
+          npm install
+          npm run dist:linux
+      - uses: actions/upload-artifact@v4
+        with:
+          name: StudyStockApp-Linux-x64
+          path: |
+            desktop/dist/StudyStockApp-Linux-x64.AppImage
+            desktop/dist/StudyStockApp-Linux-amd64.deb
+      - name: Upload Linux binaries to Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view v3.0.0 >/dev/null 2>&1 || gh release create v3.0.0 --title "学财助手 Pro v3.0.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest
+          gh release upload v3.0.0 desktop/dist/StudyStockApp-Linux-x64.AppImage desktop/dist/StudyStockApp-Linux-amd64.deb --clobber
+
+  build-macos:
+    name: macOS (Apple Silicon & Intel DMG)
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build web bundle
+        run: |
+          npm install
+          npm run build
+      - name: Build macOS DMG packages
+        working-directory: desktop
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+        run: |
+          npm install
+          npm run dist:mac:arm64
+          npm run dist:mac:x64
+      - uses: actions/upload-artifact@v4
+        with:
+          name: StudyStockApp-macOS
+          path: |
+            desktop/dist/StudyStockApp-macOS-arm64.dmg
+            desktop/dist/StudyStockApp-macOS-x64.dmg
+      - name: Upload macOS binaries to Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view v3.0.0 >/dev/null 2>&1 || gh release create v3.0.0 --title "学财助手 Pro v3.0.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest
+          gh release upload v3.0.0 desktop/dist/StudyStockApp-macOS-arm64.dmg desktop/dist/StudyStockApp-macOS-x64.dmg --clobber
+
+  build-ios-ipa:
+    name: iOS (Unsigned IPA for TrollStore/AltStore/Sideloadly)
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build web bundle & add Capacitor iOS
+        run: |
+          npm install
+          npm run build
+          npm install @capacitor/ios@^6.1.2 --no-save
+          npx cap add ios
+          npx cap sync ios
+      - name: Compile unsigned iOS .app & package .ipa
+        run: |
+          if [ -d "ios/App/App.xcworkspace" ]; then
+            xcodebuild -workspace ios/App/App.xcworkspace -scheme App -configuration Release -sdk iphoneos CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -derivedDataPath ios/build build
+          else
+            xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -sdk iphoneos CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -derivedDataPath ios/build build
+          fi
+          mkdir -p ios/Payload
+          cp -R ios/build/Build/Products/Release-iphoneos/App.app ios/Payload/App.app
+          cd ios
+          zip -r ../StudyStockApp-iOS-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: StudyStockApp-iOS-IPA
+          path: StudyStockApp-iOS-unsigned.ipa
+      - name: Upload iOS IPA to Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view v3.0.0 >/dev/null 2>&1 || gh release create v3.0.0 --title "学财助手 Pro v3.0.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest
+          gh release upload v3.0.0 StudyStockApp-iOS-unsigned.ipa --clobber

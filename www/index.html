@@ -3,6 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="学财助手" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <title>学财助手 Pro</title>
   <style>
     :root {
@@ -639,6 +646,21 @@
     }
     nav button.active { color: var(--primary); font-weight: 700; }
     nav button span.ico { font-size: 19px; line-height: 1.1; }
+
+    /* 电脑端宽屏自适应布局（Windows / macOS / Linux 桌面客户端更舒展） */
+    @media (min-width: 860px) {
+      .page { max-width: 960px; padding: 18px 22px; }
+      header { padding: 12px 24px; }
+      nav {
+        left: 50%; right: auto; width: 640px; transform: translateX(-50%);
+        bottom: 12px; border-radius: 20px; border: 1px solid var(--border);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+      }
+      body { padding-bottom: 96px; }
+      .idx-scroll { grid-template-columns: repeat(4, 1fr); }
+      .tt-course-block { font-size: 11.5px; padding: 5px 6px; }
+      .tt-course-room { font-size: 10.5px; }
+    }
   </style>
 </head>
 <body class="glass-mode">
@@ -1191,5 +1213,12 @@
   </nav>
 
   <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>

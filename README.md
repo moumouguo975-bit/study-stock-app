@@ -1,138 +1,154 @@
-# 📱 学财助手 Pro v3.0 (Study & Finance Hub)
+# 📱 学财助手 Pro v3.0 (全平台版)
+
+> **全平台学习与生活工作台**：全局流光毛玻璃 · WakeUp 风格周网格课表 · 现代分级提醒与番茄钟 · MusicFree 全曲库音乐（B站/5sing/网易/Audius） · 四六级/考研真题/柯林斯双解词典（英美双发音） · 高精度 OCR · AI 小熊猫桌宠 · 客户端直连全球股市
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20(Capacitor%206)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/UI-Global%20Glassmorphism-6366F1?style=for-the-badge" alt="Glassmorphism" />
-  <img src="https://img.shields.io/badge/Music-MusicFree%20Full%20Engine-EC4899?style=for-the-badge" alt="MusicFree" />
-  <img src="https://img.shields.io/badge/Dict-CET4%2F6%20%C2%B7%20%E8%80%83%E7%A0%94%20%C2%B7%20Collins-059669?style=for-the-badge" alt="Dictionary" />
-  <img src="https://img.shields.io/badge/CI%2FCD-Auto%20APK%20Release-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="Actions" />
+  <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk"><img src="https://img.shields.io/badge/Android-APK%20%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK" /></a>
+  <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Windows-x64-Portable.exe"><img src="https://img.shields.io/badge/Windows-x64%20%E7%BB%BF%E8%89%B2%E7%89%88-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" /></a>
+  <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Linux-x64.AppImage"><img src="https://img.shields.io/badge/Linux-AppImage-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" /></a>
+  <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-macOS-arm64.dmg"><img src="https://img.shields.io/badge/macOS-Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" /></a>
+  <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-iOS-unsigned.ipa"><img src="https://img.shields.io/badge/iOS-IPA%20%E4%BE%A7%E8%BD%BD%E5%8C%85-555555?style=for-the-badge&logo=ios&logoColor=white" alt="iOS IPA" /></a>
 </p>
 
 <p align="center">
-  <b>零服务器、云端自动构建的全能学习与生活助手：全局流光毛玻璃、WakeUp 风格周网格课表、现代分级提醒与番茄钟、MusicFree 全曲库音乐、四六级/考研真题/柯林斯双解词典、高精度 OCR、AI 小熊猫桌宠与客户端直连全球股市</b>
-</p>
-
-<p align="center">
-  <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk">
-    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E6%89%8B%E6%9C%BA%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%20APK-4F46E5?style=for-the-badge" alt="Direct APK Download" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest">
-    <img src="https://img.shields.io/badge/%F0%9F%93%A6%20Releases%20%E5%8F%91%E8%A1%8C%E7%89%88-059669?style=for-the-badge" alt="Releases" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/moumouguo975-bit/study-stock-app/actions/workflows/build_android_apk.yml">
-    <img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%20Actions%20%E4%BA%91%E7%AB%AF%E6%9E%84%E5%BB%BA-2563EB?style=for-the-badge" alt="Actions" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="#-%E4%B8%80%E9%94%AE%E4%B8%8B%E8%BD%BD%E4%B8%8E%E5%AE%89%E8%A3%85">⬇️ 一键安装</a>
-  &nbsp;·&nbsp;
-  <a href="#-%E6%96%B9%E5%BC%8F%E4%BA%8Cwindows-powershell-%E4%B8%80%E9%94%AE%E4%B8%8B%E8%BD%BD--usb-%E7%9B%B4%E8%A3%85%E6%89%8B%E6%9C%BA">💻 PowerShell 一键装</a>
-  &nbsp;·&nbsp;
-  <a href="#-%E6%96%B9%E5%BC%8F%E4%B8%89powershell-%E4%B8%80%E9%94%AE%E6%8B%89%E5%8F%96%E5%B9%B6%E5%90%AF%E5%8A%A8%E7%94%B5%E8%84%91%E9%A2%84%E8%A7%88">🖥️ 电脑端一键预览</a>
-  &nbsp;·&nbsp;
-  <a href="#-v30-%E6%A0%B8%E5%BF%83%E5%8D%87%E7%BA%A7%E4%BA%AE%E7%82%B9">✨ 功能全景</a>
-  &nbsp;·&nbsp;
-  <a href="#-%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84">📂 目录结构</a>
+  <a href="#download">⬇️ 全平台下载总表</a>
+  &nbsp;|&nbsp;
+  <a href="#android">📱 Android</a>
+  &nbsp;|&nbsp;
+  <a href="#ios">🍎 iOS / iPadOS</a>
+  &nbsp;|&nbsp;
+  <a href="#windows">🪟 Windows</a>
+  &nbsp;|&nbsp;
+  <a href="#linux">🐧 Linux</a>
+  &nbsp;|&nbsp;
+  <a href="#macos">💻 macOS</a>
+  &nbsp;|&nbsp;
+  <a href="#features">✨ 核心功能</a>
+  &nbsp;|&nbsp;
+  <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest">📦 全部发行版</a>
 </p>
 
 ---
 
-## ⬇️ 一键下载与安装
+<a id="download"></a>
+## ⬇️ 全平台一键下载总表
 
-支持 **Android 10 (API 29) 及以上** 手机；所有个人数据（课表、生词本、API Key、音乐插件）均仅保存在手机本地。
+| 平台 | 适用系统 | 推荐直接下载（免登录免解压） | 备选安装包 / 安装方式 |
+| :--- | :--- | :--- | :--- |
+| **📱 Android** | Android 10+ 手机/平板 | [**StudyStockApp-latest.apk**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk) | [ADB / PowerShell 一键装](#android) |
+| **🍎 iOS / iPadOS** | iPhone / iPad | [**StudyStockApp-iOS-unsigned.ipa**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-iOS-unsigned.ipa) | [TrollStore / AltStore / Safari PWA](#ios) |
+| **🪟 Windows** | Windows 10 / 11 (x64) | [**绿色便携单文件 .exe**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Windows-x64-Portable.exe) | [**标准安装版 Setup.exe**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Windows-x64-Setup.exe) · [PowerShell 一键装](#windows) |
+| **🐧 Linux** | Ubuntu / Debian / Arch / Fedora (x64) | [**通用免安装 .AppImage**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Linux-x64.AppImage) | [**Debian/Ubuntu .deb**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Linux-amd64.deb) · [终端一行安装](#linux) |
+| **💻 macOS** | macOS 12+ (M1–M4 / Intel) | [**Apple Silicon (arm64).dmg**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-macOS-arm64.dmg) | [**Intel (x64).dmg**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-macOS-x64.dmg) · [打开说明](#macos) |
 
-### 📱 方式一：手机浏览器直链一键安装（最简单，免解压免登录）
-👉 [**点击直接下载最新 `StudyStockApp-latest.apk`**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk)
-
-- 也可前往 [**📦 Releases 最新发行页**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest) 查看版本说明并下载。
-- 如需查看每次提交的自动编译产物，可前往 [**⚙️ GitHub Actions 构建页**](https://github.com/moumouguo975-bit/study-stock-app/actions/workflows/build_android_apk.yml)。
+> 🔎 查看所有历史版本与云端编译日志：[Releases 页面](https://github.com/moumouguo975-bit/study-stock-app/releases) · [Android 编译记录](https://github.com/moumouguo975-bit/study-stock-app/actions/workflows/build_android_apk.yml) · [Win/Linux/macOS/iOS 编译记录](https://github.com/moumouguo975-bit/study-stock-app/actions/workflows/build_multiplatform.yml)
 
 ---
 
-### 💻 方式二：Windows PowerShell 一键下载 / USB 直装手机
+<a id="android"></a>
+## 📱 Android 安装方式
 
-#### 1) 一键下载最新 APK 到桌面
-在 Windows PowerShell 中直接粘贴执行：
+- **方式 1（最简单）**：手机浏览器直接点击 [**StudyStockApp-latest.apk**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk) 下载并安装。
+- **方式 2（Windows PowerShell 一键下载 / ADB 直装到手机）**：
 ```powershell
-$apk = "$env:USERPROFILE\Desktop\StudyStockApp-latest.apk"; Invoke-WebRequest "https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk" -OutFile $apk; Write-Host "✅ 已下载到桌面：$apk" -ForegroundColor Green; explorer.exe "/select,$apk"
-```
-
-#### 2) 手机连电脑 USB 调试，PowerShell 一键下载并 `adb` 直装到手机
-```powershell
-$apk = "$env:TEMP\StudyStockApp-latest.apk"; Invoke-WebRequest "https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk" -OutFile $apk; if (Get-Command adb -ErrorAction SilentlyContinue) { adb install -r $apk } else { Write-Host "⚠️ 未检测到 adb，已保存至 $apk，请传到手机安装" -ForegroundColor Yellow }
+$apk = "$env:USERPROFILE\Desktop\StudyStockApp-latest.apk"; Invoke-WebRequest "https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk" -OutFile $apk; if (Get-Command adb -ErrorAction SilentlyContinue) { adb install -r $apk } else { explorer.exe "/select,$apk" }
 ```
 
 ---
 
-### 🖥️ 方式三：PowerShell 一键拉取并启动电脑端本地预览
+<a id="ios"></a>
+## 🍎 iOS / iPadOS 安装方式
 
-无需安卓手机，在 Windows 电脑上一行 PowerShell 即可拉取、构建并打开 `http://127.0.0.1:4173`（仅监听本机 `127.0.0.1`，不暴露公网，自带本地跨域转发）：
+- **方式 1（原生 App 侧载，支持 TrollStore / AltStore / Sideloadly / 爱思助手）**：
+  直接下载未签名安装包 [**StudyStockApp-iOS-unsigned.ipa**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-iOS-unsigned.ipa)，使用 TrollStore 永久免签安装，或通过 Sideloadly / AltStore 自签安装到 iPhone / iPad。
+- **方式 2（零签名 Safari PWA 全屏桌面应用）**：
+  本项目已内置完整 PWA 清单（`manifest.webmanifest`）、桌面图标与离线缓存（`sw.js`）。在局域网或自部署地址用 Safari 打开后，点击底部 **分享按钮 →「添加到主屏幕」**，即可获得全屏无地址栏的原生级图标体验。
+
+---
+
+<a id="windows"></a>
+## 🪟 Windows 安装方式
+
+- **免安装绿色版**：直接下载 [**StudyStockApp-Windows-x64-Portable.exe**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Windows-x64-Portable.exe)，双击即开（内置独立代理内核，翻译/四六级考研词典/B站5sing音乐/股市零跨域直连）。
+- **标准安装版**：下载 [**StudyStockApp-Windows-x64-Setup.exe**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Windows-x64-Setup.exe) 创建桌面快捷方式。
+- **PowerShell 一行下载并直接运行绿色版**：
+```powershell
+$exe = "$env:USERPROFILE\Desktop\StudyStockApp.exe"; Invoke-WebRequest "https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Windows-x64-Portable.exe" -OutFile $exe; Start-Process $exe
+```
+- **PowerShell 一行拉取源码并在浏览器本地预览（免下桌面包）**：
 ```powershell
 git clone https://github.com/moumouguo975-bit/study-stock-app.git; Set-Location study-stock-app; npm install; npm run build; Start-Process "http://127.0.0.1:4173"; npm run preview
 ```
 
 ---
 
-## ✨ v3.0 核心升级亮点
+<a id="linux"></a>
+## 🐧 Linux 安装方式（Ubuntu / Debian / Arch / Fedora）
 
-### 1. 🎨 全局毛玻璃拟态 & 60fps 跟手交互
-- **真·全局毛玻璃**：GPU 合成流光背景层，顶栏、底栏、天气仪表盘、所有卡片、输入框、弹窗、周课表、提醒倒计时、全屏响铃与悬浮查词卡统一半透明磨砂质感，完美适配浅色/暗黑模式与全面屏安全区。
-- **100% 跟手零掉帧**：底栏液态胶囊采用 Pointer Events + `requestAnimationFrame` + GPU `translate3d` 实时跟随，松手瞬间切换页面，彻底根治拖动卡顿。
-
-### 2. 📅 WakeUp 风格周网格课表 & 多通道一键导入
-- **视觉周课表**：默认呈现 7 天 × 12 节彩色毛玻璃网格课表（自动对齐日期、今日高亮、冲突课程角标、当前时间红色进度线、左右滑动切周、网格/列表一键切换、支持自定义 12 节作息时间）。
-- **所见即所得排课**：点击任意空格子直接新增课程，点击任意课程块可查看详情、编辑、换色、写系统闹钟/系统日历或删除。
-- **多通道一键导入与本地备份**：
-  - **📷 截图/拍照 OCR 智能识别导入**（兼容教务截图换行、单双周、教师与各类教学楼教室解析）；
-  - **📋 教务文本 / WakeUp JSON / ICS 日历 / CSV** 一键粘贴或选文件批量导入；
-  - **📤 纯本地 JSON / ICS 导出备份**，所有数据仅存本机。
-
-### 3. ⏰ 现代化提醒中心、贪睡响铃 & 专注番茄钟
-- **实时倒计时 Hero 卡**：自动汇总下一节课与最近考试/待办，每秒动态刷新。
-- **现代分级日程**：支持 `考试 / 日程 / 待办 / 闹钟` 分类、高/中/低优先级、重复周期、**双阶段提前预警**（如提前 1 天 + 提前 30 分钟）与完成打卡。
-- **毛玻璃全屏响铃 + 贪睡**：内置 4 种铃声风格（清脆风铃渐强 / 轻快钢琴 / 经典唤醒 / 纯震动），支持 **5 分钟 / 10 分钟贪睡再响**，并保留手机底层系统闹钟与日历同步。
-- **专注番茄钟**：15/25/45/60 分钟学习倒计时，专注结束自动提醒并统计次数。
-
-### 4. 🎵 MusicFree 全曲库音乐引擎 & 跨源同步歌词
-- **内置免费完整版音源**：新增 **B站全曲库（完整高码率音频流，原生 `Referer` 透传）** 与 **5sing 完整曲库**，配合网易公开源与 Audius 欧美完整源，告别“搜不到 / 只有 30 秒试听”。
-- **跨源同步 LRC 歌词 & 一键换完整源**：自动跨源匹配滚动歌词（点击歌词跳转进度）；遇到试听或异常源时支持一键「🔁 换完整源」；内置 3 组精选 GitHub/Gitee 开源社区 MusicFree 聚合订阅源。
-- **零占用后台播放 & 硬件 EQ**：原生 `MusicService` 前台服务 + 5 种音效预设 + 3 段均衡器 + 本地音频 SAF 原路径直读 + 4 种离线助眠白噪音。
-
-### 5. 🌐 权威词典翻译：四六级 / 考研真题 / 柯林斯英英 / 英美双发音
-- **英美双真人发音**：提供 `🇺🇸 美音` 与 `🇬🇧 英音` 双按钮真人发声，并支持 Android 原生 TTS `en-GB` / `en-US` 口音区分。
-- **5 大权威模块**：自动标注 `CET4 / CET6 / 考研 / IELTS / TOEFL / GRE` 与柯林斯星级，覆盖**历年真题原句、写作高分表达、柯林斯高阶双解、英英权威解释、近义词辨析、常用固定短语、网络流行热词短语、词根词缀巧记与词源**。
-- **国内直连高速引擎**：有道全量接口设为第 1 顺位（国内直连秒出整句翻译与完整词典，不受 Google 限流影响），Google / MyMemory / FreeDictionary 多重兜底。
-- **全局点词悬浮查词卡 & 生词本**：在例句、译文、资料库笔记中**单击任意英文词**弹出轻量毛玻璃悬浮释义卡，双击跳完整详情；内置**生词本**支持按考试标签筛选、遮罩背诵自测与本地导出。
-
-### 6. 📈 客户端直连全球股市 & 每日财经头条
-- 默认支持**客户端直连东方财富 / Yahoo 实时拉取 A股 / 港股 / 美股 / 欧亚大盘与龙头股走势**，支持 5 日分时 / 1 月 / 3 月 / 1 年切换与手指滑动十字准星查价。
+- **通用 AppImage（一行命令下载并运行）**：
+```bash
+curl -L "https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Linux-x64.AppImage" -o ~/StudyStockApp.AppImage && chmod +x ~/StudyStockApp.AppImage && ~/StudyStockApp.AppImage --no-sandbox
+```
+- **Ubuntu / Debian / Deepin / Mint（`.deb` 一行安装）**：
+```bash
+curl -L "https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-Linux-amd64.deb" -o /tmp/studystock.deb && sudo apt install -y /tmp/studystock.deb
+```
 
 ---
 
+<a id="macos"></a>
+## 💻 macOS 安装方式（Apple Silicon & Intel）
+
+- **Apple Silicon (M1 / M2 / M3 / M4)**：下载 [**StudyStockApp-macOS-arm64.dmg**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-macOS-arm64.dmg)
+- **Intel Mac**：下载 [**StudyStockApp-macOS-x64.dmg**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-macOS-x64.dmg)
+- 拖入 `Applications` 文件夹后，因开源未购买苹果开发者签名，首次打开若提示“无法验证开发者”，在终端执行一行解除隔离即可正常打开：
+```bash
+xattr -cr /Applications/StudyStockApp.app && open /Applications/StudyStockApp.app
+```
+
+---
+
+<a id="features"></a>
+## ✨ v3.0 核心功能全景
+
+1. **🎨 全局毛玻璃拟态 & 60fps 跟手交互**：GPU 合成流光背景，顶栏/底栏/卡片/课表/提醒/弹窗全覆盖，浅色/暗黑模式自动适配；手机端与电脑宽屏双套自适应布局。
+2. **📅 WakeUp 风格周网格课表 & 一键导入**：7×12 彩色毛玻璃周网格、自定义节次作息、点空格子排课、点课块编辑换色、左右滑动切周；支持 **OCR 识图导入 / 教务文本粘贴 / WakeUp JSON / ICS 日历导入导出**。
+3. **⏰ 现代化提醒中心、贪睡响铃 & 番茄钟**：实时倒计时卡片、高/中/低优先级与双阶段提前预警、4 种渐强铃声 + 5/10 分钟贪睡、15–60 分钟专注番茄钟、Android 底层系统闹钟/日历同步。
+4. **🎵 MusicFree 全曲库音乐 & 跨源 LRC 歌词**：内置 **B站全曲库（完整高码率）** + **5sing 完整曲库** + 网易公开 + Audius，支持自动跨源滚动歌词、一键「换完整源」、社区开源聚合订阅源、本地音频直读、硬件 EQ 与助眠白噪音。
+5. **🌐 权威词典翻译（四六级/考研/柯林斯/英美双发音）**：国内直连高速引擎，展示 `CET4/CET6/考研/IELTS/TOEFL/GRE` 考纲标签、柯林斯星级、历年真题原句、写作高分表达、英英双解、近义辨析、网络流行短语、词根词缀；**单击任意英文词弹出轻量毛玻璃悬浮释义卡**，内置生词本支持遮罩背诵自测。
+6. **📈 客户端直连全球股市 & 每日财经**：支持 A股/港股/美股/欧亚指数与个股实时走势图（5日/1月/3月/1年十字准星查价），所有个人数据 100% 仅存本地。
+
+---
+
+<a id="structure"></a>
 ## 📂 目录结构
 
 ```text
 study-stock-app/
-├── package.json                           # 依赖与构建/本地预览脚本
-├── capacitor.config.json                  # Capacitor Android 应用配置
-├── stocks.json                            # 关注指数与个股配置
-├── scripts/
-│   ├── dev_preview.mjs                    # 仅监听 127.0.0.1 的本机预览与代理脚本
-│   └── fetch_stocks.py                    # Actions 定时股市与新闻抓取脚本
+├── package.json                           # Web/Capacitor 依赖与打包脚本
+├── capacitor.config.json                  # Android / iOS 原生工程配置
+├── desktop/
+│   ├── package.json                       # Electron 跨平台桌面端配置 (Win/Linux/macOS)
+│   ├── main.js                            # 桌面端主进程（内置零跨域本地代理）
+│   └── icon.png                           # 桌面应用图标
 ├── www/
-│   └── index.html                         # 全局毛玻璃样式与移动端 UI 结构
+│   ├── index.html                         # 全局毛玻璃移动端 + 宽屏响应式 UI
+│   ├── manifest.webmanifest               # iOS / Android / 桌面 PWA 清单
+│   ├── sw.js                              # PWA 离线外壳 Service Worker
+│   └── icon.svg / icon-192.png / icon-512.png / apple-touch-icon.png
 ├── src/
 │   ├── app.js                             # 主入口（外观/60fps导航/天气/响铃/资料库/直连股市）
-│   ├── utils.js                           # 安全转义、存储、HTTP 与本地预览桥接工具
+│   ├── utils.js                           # 安全转义、存储、HTTP 与桌面/本地代理桥接
 │   ├── schedule-pro.js                    # WakeUp风格周网格课表、多通道导入与提醒番茄钟
 │   ├── music-pro.js                       # MusicFree全曲库引擎、跨源歌词与播放器
 │   ├── dict-pro.js                        # 四六级/考研/柯林斯双解词典、悬浮查词与生词本
-│   ├── ocr-web.js                         # 网页/离线/远程三模 OCR 识别桥接
+│   ├── ocr-web.js                         # 免费网页 / 离线 RapidOCR / 远程 Umi-OCR 桥接
 │   └── panda-pet.js                       # 可吸附隐藏 AI 小熊猫桌宠
+├── scripts/
+│   ├── dev_preview.mjs                    # 仅监听 127.0.0.1 的本机预览脚本
+│   └── fetch_stocks.py                    # Actions 定时股市与新闻抓取脚本
 └── .github/workflows/
-    ├── build_android_apk.yml              # 云端编译 Android APK 并自动发布 Latest Release
+    ├── build_android_apk.yml              # 自动编译 Android APK 并发布至 Latest Release
+    ├── build_multiplatform.yml            # 自动编译 Windows / Linux / macOS / iOS 并发布至 Latest Release
     └── update_stocks.yml                  # 定时更新市场数据
 ```

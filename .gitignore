@@ -1,6 +1,10 @@
 node_modules/
+desktop/node_modules/
+desktop/dist/
 android/
+ios/
 www/app.js
 package-lock.json
+desktop/package-lock.json
 .DS_Store
 GEMINI_TASK.md

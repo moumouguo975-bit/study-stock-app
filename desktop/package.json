@@ -1,0 +1,94 @@
+{
+  "name": "study-stock-app-desktop",
+  "productName": "StudyStockApp",
+  "version": "3.0.0",
+  "description": "学财助手 Pro 桌面客户端 (Windows / Linux / macOS)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable nsis --x64",
+    "dist:linux": "electron-builder --linux AppImage deb --x64",
+    "dist:mac:arm64": "electron-builder --mac dmg --arm64",
+    "dist:mac:x64": "electron-builder --mac dmg --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.personal.studyhub.desktop",
+    "productName": "StudyStockApp",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "icon.png",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../www",
+        "to": "www",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "win": {
+      "icon": "icon.png",
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        },
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "StudyStockApp-Windows-x64-Portable.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "StudyStockApp-Windows-x64-Setup.exe"
+    },
+    "linux": {
+      "icon": "icon.png",
+      "category": "Education",
+      "synopsis": "Study & Finance Hub Pro",
+      "maintainer": "moumouguo975-bit <333001270+moumouguo975-bit@users.noreply.github.com>",
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": ["x64"]
+        },
+        {
+          "target": "deb",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "appImage": {
+      "artifactName": "StudyStockApp-Linux-x64.AppImage"
+    },
+    "deb": {
+      "artifactName": "StudyStockApp-Linux-amd64.deb"
+    },
+    "mac": {
+      "icon": "icon.png",
+      "category": "public.app-category.education",
+      "identity": null,
+      "target": [
+        {
+          "target": "dmg",
+          "arch": ["arm64", "x64"]
+        }
+      ],
+      "artifactName": "StudyStockApp-macOS-${arch}.dmg"
+    }
+  }
+}
