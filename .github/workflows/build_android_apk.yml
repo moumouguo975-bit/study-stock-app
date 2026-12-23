@@ -6,6 +6,9 @@ on:
     paths-ignore:
       - 'data/**'
       - 'README.md'
+      - 'desktop/**'
+      - '.github/workflows/build_multiplatform.yml'
+      - '.github/workflows/update_stocks.yml'
   workflow_dispatch:
 
 permissions:
