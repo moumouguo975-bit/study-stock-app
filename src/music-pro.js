@@ -201,7 +201,7 @@ const BUILTIN_MF_PLUGINS = [
     id: 'builtin_bilibili_full',
     enabled: true,
     builtin: true,
-    builtinVer: 2,
+    builtinVer: 3,
     srcUrl: '',
     code: `
       const axios = require("axios");
@@ -213,21 +213,20 @@ const BUILTIN_MF_PLUGINS = [
         if (p.length === 3) return (p[0] || 0) * 3600 + (p[1] || 0) * 60 + (p[2] || 0);
         return Number(str) || 0;
       }
-      const BILI_HDRS = {
-        Referer: "https://www.bilibili.com/",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-        Cookie: "buvid3=infoc;"
-      };
+      const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
+      // 注意：搜索接口需要 buvid3 Cookie，但 playurl/pagelist 带假 buvid3 会触发 B 站 412 风控，必须拆分请求头！
+      const SEARCH_HDRS = { Referer: "https://www.bilibili.com/", "User-Agent": UA, Cookie: "buvid3=infoc;" };
+      const PLAY_HDRS = { Referer: "https://www.bilibili.com/", "User-Agent": UA };
       module.exports = {
         platform: "B站全曲库(完整)",
-        version: "2.0.0",
+        version: "3.0.0",
         author: "StudyHub",
         supportedSearchType: ["music"],
         async search(query, page, type) {
           if (type !== "music") return { isEnd: true, data: [] };
           const res = await axios.get("https://api.bilibili.com/x/web-interface/search/type", {
             params: { search_type: "video", keyword: query, page: page || 1, page_size: 12 },
-            headers: BILI_HDRS
+            headers: SEARCH_HDRS
           });
           const rows = (res.data && res.data.data && res.data.data.result) || [];
           return {
@@ -237,6 +236,7 @@ const BUILTIN_MF_PLUGINS = [
               return {
                 id: r.bvid,
                 bvid: r.bvid,
+                aid: r.aid,
                 title: he.decode(String(r.title || "").replace(/<[^>]+>/g, "")).trim(),
                 artist: r.author || "Bilibili",
                 album: "B站完整音频",
@@ -248,36 +248,58 @@ const BUILTIN_MF_PLUGINS = [
           };
         },
         async getMediaSource(item, quality) {
-          const pRes = await axios.get("https://api.bilibili.com/x/player/pagelist", {
-            params: { bvid: item.bvid || item.id },
-            headers: BILI_HDRS
-          });
-          const cid = pRes.data && pRes.data.data && pRes.data.data[0] && pRes.data.data[0].cid;
-          if (!cid) throw new Error("未获取到 B站音频 CID");
-          const playRes = await axios.get("https://api.bilibili.com/x/player/playurl", {
-            params: { bvid: item.bvid || item.id, cid, fnval: 16 },
-            headers: BILI_HDRS
-          });
-          const audios = (playRes.data && playRes.data.data && playRes.data.data.dash && playRes.data.data.dash.audio) || [];
-          let url = "";
-          if (audios.length) {
-            const sorted = [...audios].sort((a, b) => (b.bandwidth || 0) - (a.bandwidth || 0));
-            const picked = quality === "low" ? sorted[sorted.length - 1] : (quality === "standard" && sorted.length > 1 ? sorted[1] : sorted[0]);
-            url = picked.baseUrl || picked.base_url || (picked.backupUrl && picked.backupUrl[0]) || "";
+          const bvid = item.bvid || item.id;
+          let cid = item.cid;
+          if (!cid) {
+            try {
+              const pRes = await axios.get("https://api.bilibili.com/x/player/pagelist", {
+                params: { bvid },
+                headers: PLAY_HDRS
+              });
+              cid = pRes.data && pRes.data.data && pRes.data.data[0] && pRes.data.data[0].cid;
+            } catch {}
           }
-          if (!url) {
-            const html5Res = await axios.get("https://api.bilibili.com/x/player/playurl", {
-              params: { bvid: item.bvid || item.id, cid, qn: 64, platform: "html5" },
-              headers: BILI_HDRS
+          if (!cid) {
+            const vRes = await axios.get("https://api.bilibili.com/x/web-interface/view", {
+              params: { bvid },
+              headers: PLAY_HDRS
             });
-            url = (html5Res.data && html5Res.data.data && html5Res.data.data.durl && html5Res.data.data.durl[0] && html5Res.data.data.durl[0].url) || "";
+            cid = vRes.data && vRes.data.data && vRes.data.data.cid;
           }
+          if (!cid) throw new Error("未获取到 B站音频 CID");
+
+          let url = "";
+          try {
+            const playRes = await axios.get("https://api.bilibili.com/x/player/playurl", {
+              params: { bvid, cid, fnval: 16 },
+              headers: PLAY_HDRS
+            });
+            const dash = playRes.data && playRes.data.data && playRes.data.data.dash;
+            const audios = (dash && dash.audio) || [];
+            if (audios.length) {
+              const sorted = [...audios].sort((a, b) => (b.bandwidth || 0) - (a.bandwidth || 0));
+              const picked = quality === "low" ? sorted[sorted.length - 1] : (quality === "standard" && sorted.length > 1 ? sorted[1] : sorted[0]);
+              url = picked.baseUrl || picked.base_url || (picked.backupUrl && picked.backupUrl[0]) || (picked.backup_url && picked.backup_url[0]) || "";
+            }
+          } catch {}
+
+          if (!url) {
+            try {
+              const html5Res = await axios.get("https://api.bilibili.com/x/player/playurl", {
+                params: { bvid, cid, qn: 64, fnval: 1, platform: "html5", high_quality: 1 },
+                headers: PLAY_HDRS
+              });
+              const durl = html5Res.data && html5Res.data.data && html5Res.data.data.durl;
+              url = (durl && durl[0] && (durl[0].url || (durl[0].backup_url && durl[0].backup_url[0]))) || "";
+            } catch {}
+          }
+
           if (!url) throw new Error("B站未返回音频流");
           return {
             url,
             headers: {
               Referer: "https://www.bilibili.com/",
-              "User-Agent": BILI_HDRS["User-Agent"]
+              "User-Agent": UA
             }
           };
         }
