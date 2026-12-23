@@ -8,6 +8,9 @@ on:
       - 'README.md'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-apk:
     runs-on: ubuntu-latest
@@ -1023,3 +1026,17 @@ jobs:
         with:
           name: StudyStockApp-Android-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Publish Direct Download APK to Latest Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk StudyStockApp-latest.apk
+          if gh release view v3.0.0 >/dev/null 2>&1; then
+            gh release upload v3.0.0 StudyStockApp-latest.apk --clobber
+          else
+            gh release create v3.0.0 StudyStockApp-latest.apk \
+              --title "学财助手 Pro v3.0.0" \
+              --notes "最新自动编译版：支持全局毛玻璃、WakeUp风格周网格课表、现代分级提醒与番茄钟、MusicFree全曲库（B站/5sing/网易/Audius）、四六级/考研真题/柯林斯双解词典与英美双发音。手机点击 StudyStockApp-latest.apk 即可直装，无需解压。" \
+              --latest
+          fi

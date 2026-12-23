@@ -5,12 +5,74 @@
   <img src="https://img.shields.io/badge/UI-Global%20Glassmorphism-6366F1?style=for-the-badge" alt="Glassmorphism" />
   <img src="https://img.shields.io/badge/Music-MusicFree%20Full%20Engine-EC4899?style=for-the-badge" alt="MusicFree" />
   <img src="https://img.shields.io/badge/Dict-CET4%2F6%20%C2%B7%20%E8%80%83%E7%A0%94%20%C2%B7%20Collins-059669?style=for-the-badge" alt="Dictionary" />
-  <img src="https://img.shields.io/badge/Privacy-Private%20%26%20Local--First-F59E0B?style=for-the-badge" alt="Privacy" />
+  <img src="https://img.shields.io/badge/CI%2FCD-Auto%20APK%20Release-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="Actions" />
 </p>
 
 <p align="center">
-  <b>纯自用、零服务器、私有仓库友好的全能学习与生活助手：全局流光毛玻璃、WakeUp 风格周网格课表、现代分级提醒与番茄钟、MusicFree 全曲库音乐、四六级/考研真题/柯林斯双解词典、高精度 OCR、AI 小熊猫桌宠与客户端直连全球股市</b>
+  <b>零服务器、云端自动构建的全能学习与生活助手：全局流光毛玻璃、WakeUp 风格周网格课表、现代分级提醒与番茄钟、MusicFree 全曲库音乐、四六级/考研真题/柯林斯双解词典、高精度 OCR、AI 小熊猫桌宠与客户端直连全球股市</b>
 </p>
+
+<p align="center">
+  <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk">
+    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E6%89%8B%E6%9C%BA%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%20APK-4F46E5?style=for-the-badge" alt="Direct APK Download" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest">
+    <img src="https://img.shields.io/badge/%F0%9F%93%A6%20Releases%20%E5%8F%91%E8%A1%8C%E7%89%88-059669?style=for-the-badge" alt="Releases" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/moumouguo975-bit/study-stock-app/actions/workflows/build_android_apk.yml">
+    <img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%20Actions%20%E4%BA%91%E7%AB%AF%E6%9E%84%E5%BB%BA-2563EB?style=for-the-badge" alt="Actions" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="#-%E4%B8%80%E9%94%AE%E4%B8%8B%E8%BD%BD%E4%B8%8E%E5%AE%89%E8%A3%85">⬇️ 一键安装</a>
+  &nbsp;·&nbsp;
+  <a href="#-%E6%96%B9%E5%BC%8F%E4%BA%8Cwindows-powershell-%E4%B8%80%E9%94%AE%E4%B8%8B%E8%BD%BD--usb-%E7%9B%B4%E8%A3%85%E6%89%8B%E6%9C%BA">💻 PowerShell 一键装</a>
+  &nbsp;·&nbsp;
+  <a href="#-%E6%96%B9%E5%BC%8F%E4%B8%89powershell-%E4%B8%80%E9%94%AE%E6%8B%89%E5%8F%96%E5%B9%B6%E5%90%AF%E5%8A%A8%E7%94%B5%E8%84%91%E9%A2%84%E8%A7%88">🖥️ 电脑端一键预览</a>
+  &nbsp;·&nbsp;
+  <a href="#-v30-%E6%A0%B8%E5%BF%83%E5%8D%87%E7%BA%A7%E4%BA%AE%E7%82%B9">✨ 功能全景</a>
+  &nbsp;·&nbsp;
+  <a href="#-%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84">📂 目录结构</a>
+</p>
+
+---
+
+## ⬇️ 一键下载与安装
+
+支持 **Android 10 (API 29) 及以上** 手机；所有个人数据（课表、生词本、API Key、音乐插件）均仅保存在手机本地。
+
+### 📱 方式一：手机浏览器直链一键安装（最简单，免解压免登录）
+👉 [**点击直接下载最新 `StudyStockApp-latest.apk`**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk)
+
+- 也可前往 [**📦 Releases 最新发行页**](https://github.com/moumouguo975-bit/study-stock-app/releases/latest) 查看版本说明并下载。
+- 如需查看每次提交的自动编译产物，可前往 [**⚙️ GitHub Actions 构建页**](https://github.com/moumouguo975-bit/study-stock-app/actions/workflows/build_android_apk.yml)。
+
+---
+
+### 💻 方式二：Windows PowerShell 一键下载 / USB 直装手机
+
+#### 1) 一键下载最新 APK 到桌面
+在 Windows PowerShell 中直接粘贴执行：
+```powershell
+$apk = "$env:USERPROFILE\Desktop\StudyStockApp-latest.apk"; Invoke-WebRequest "https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk" -OutFile $apk; Write-Host "✅ 已下载到桌面：$apk" -ForegroundColor Green; explorer.exe "/select,$apk"
+```
+
+#### 2) 手机连电脑 USB 调试，PowerShell 一键下载并 `adb` 直装到手机
+```powershell
+$apk = "$env:TEMP\StudyStockApp-latest.apk"; Invoke-WebRequest "https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk" -OutFile $apk; if (Get-Command adb -ErrorAction SilentlyContinue) { adb install -r $apk } else { Write-Host "⚠️ 未检测到 adb，已保存至 $apk，请传到手机安装" -ForegroundColor Yellow }
+```
+
+---
+
+### 🖥️ 方式三：PowerShell 一键拉取并启动电脑端本地预览
+
+无需安卓手机，在 Windows 电脑上一行 PowerShell 即可拉取、构建并打开 `http://127.0.0.1:4173`（仅监听本机 `127.0.0.1`，不暴露公网，自带本地跨域转发）：
+```powershell
+git clone https://github.com/moumouguo975-bit/study-stock-app.git; Set-Location study-stock-app; npm install; npm run build; Start-Process "http://127.0.0.1:4173"; npm run preview
+```
 
 ---
 
@@ -24,7 +86,7 @@
 - **视觉周课表**：默认呈现 7 天 × 12 节彩色毛玻璃网格课表（自动对齐日期、今日高亮、冲突课程角标、当前时间红色进度线、左右滑动切周、网格/列表一键切换、支持自定义 12 节作息时间）。
 - **所见即所得排课**：点击任意空格子直接新增课程，点击任意课程块可查看详情、编辑、换色、写系统闹钟/系统日历或删除。
 - **多通道一键导入与本地备份**：
-  - **📷 截图/拍照 OCR 智能识别导入**（兼容教务截图换行、单双周、教师与教学楼教室解析）；
+  - **📷 截图/拍照 OCR 智能识别导入**（兼容教务截图换行、单双周、教师与各类教学楼教室解析）；
   - **📋 教务文本 / WakeUp JSON / ICS 日历 / CSV** 一键粘贴或选文件批量导入；
   - **📤 纯本地 JSON / ICS 导出备份**，所有数据仅存本机。
 
@@ -40,27 +102,13 @@
 - **零占用后台播放 & 硬件 EQ**：原生 `MusicService` 前台服务 + 5 种音效预设 + 3 段均衡器 + 本地音频 SAF 原路径直读 + 4 种离线助眠白噪音。
 
 ### 5. 🌐 权威词典翻译：四六级 / 考研真题 / 柯林斯英英 / 英美双发音
-- **英美双真人发音**：提供 `🇺🇸 美音` 与 `🇬🇧 英音` 双按钮真人发声，并修复 Android 原生 TTS `en-GB` / `en-US` 口音区分。
+- **英美双真人发音**：提供 `🇺🇸 美音` 与 `🇬🇧 英音` 双按钮真人发声，并支持 Android 原生 TTS `en-GB` / `en-US` 口音区分。
 - **5 大权威模块**：自动标注 `CET4 / CET6 / 考研 / IELTS / TOEFL / GRE` 与柯林斯星级，覆盖**历年真题原句、写作高分表达、柯林斯高阶双解、英英权威解释、近义词辨析、常用固定短语、网络流行热词短语、词根词缀巧记与词源**。
 - **国内直连高速引擎**：有道全量接口设为第 1 顺位（国内直连秒出整句翻译与完整词典，不受 Google 限流影响），Google / MyMemory / FreeDictionary 多重兜底。
 - **全局点词悬浮查词卡 & 生词本**：在例句、译文、资料库笔记中**单击任意英文词**弹出轻量毛玻璃悬浮释义卡，双击跳完整详情；内置**生词本**支持按考试标签筛选、遮罩背诵自测与本地导出。
 
-### 6. 🔒 隐私安全与客户端直连股市
-- **私有仓库友好**：股市模块默认改为**客户端直连东方财富 / Yahoo 实时拉取 A股/港股/美股/欧亚行情**，无需公开 GitHub 仓库；所有 API Key、课表、生词本、音乐插件均仅存本机。
-
----
-
-## 🛠️ 本地开发与预览
-
-```bash
-npm install
-npm run build     # 打包 src/app.js -> www/app.js
-npm run preview   # 启动仅限本机 127.0.0.1:4173 的预览服务（含本地跨域转发）
-```
-
-## ⬇️ 获取最新 Android APK
-
-推送代码到你的私有仓库后，GitHub Actions（`.github/workflows/build_android_apk.yml`）会自动云端编译并上传私有构建产物 `StudyStockApp-Android-APK`（仅仓库所有者可见与下载）。
+### 6. 📈 客户端直连全球股市 & 每日财经头条
+- 默认支持**客户端直连东方财富 / Yahoo 实时拉取 A股 / 港股 / 美股 / 欧亚大盘与龙头股走势**，支持 5 日分时 / 1 月 / 3 月 / 1 年切换与手指滑动十字准星查价。
 
 ---
 
@@ -85,6 +133,6 @@ study-stock-app/
 │   ├── ocr-web.js                         # 网页/离线/远程三模 OCR 识别桥接
 │   └── panda-pet.js                       # 可吸附隐藏 AI 小熊猫桌宠
 └── .github/workflows/
-    ├── build_android_apk.yml              # 云端编译 Android APK（含 MusicService & RapidOCR）
+    ├── build_android_apk.yml              # 云端编译 Android APK 并自动发布 Latest Release
     └── update_stocks.yml                  # 定时更新市场数据
 ```
