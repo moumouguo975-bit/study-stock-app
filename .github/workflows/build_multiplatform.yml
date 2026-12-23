@@ -43,11 +43,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         shell: pwsh
         run: |
-          gh release view v3.0.0 *> $null
+          gh release view v3.1.0 *> $null
           if ($LASTEXITCODE -ne 0) {
-            gh release create v3.0.0 --title "学财助手 Pro v3.0.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest
+            gh release create v3.1.0 --title "学财助手 Pro v3.1.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest
           }
-          gh release upload v3.0.0 desktop/dist/StudyStockApp-Windows-x64-Portable.exe desktop/dist/StudyStockApp-Windows-x64-Setup.exe --clobber
+          gh release upload v3.1.0 desktop/dist/StudyStockApp-Windows-x64-Portable.exe desktop/dist/StudyStockApp-Windows-x64-Setup.exe --clobber
 
   build-linux:
     name: Linux (AppImage & Debian .deb)
@@ -78,12 +78,12 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release view v3.0.0 >/dev/null 2>&1 || gh release create v3.0.0 --title "学财助手 Pro v3.0.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest
-          gh release upload v3.0.0 desktop/dist/StudyStockApp-Linux-x64.AppImage desktop/dist/StudyStockApp-Linux-amd64.deb --clobber
+          gh release view v3.1.0 >/dev/null 2>&1 || gh release create v3.1.0 --title "学财助手 Pro v3.1.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest || true
+          gh release upload v3.1.0 desktop/dist/StudyStockApp-Linux-x64.AppImage desktop/dist/StudyStockApp-Linux-amd64.deb --clobber
 
-  build-macos:
-    name: macOS (Apple Silicon & Intel DMG)
-    runs-on: macos-latest
+  build-apple:
+    name: macOS (ARM64 & Intel DMG) + iOS (Unsigned IPA)
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -93,7 +93,7 @@ jobs:
         run: |
           npm install
           npm run build
-      - name: Build macOS DMG packages
+      - name: Build macOS DMG packages (arm64 & x64)
         working-directory: desktop
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: false
@@ -111,30 +111,24 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release view v3.0.0 >/dev/null 2>&1 || gh release create v3.0.0 --title "学财助手 Pro v3.0.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest
-          gh release upload v3.0.0 desktop/dist/StudyStockApp-macOS-arm64.dmg desktop/dist/StudyStockApp-macOS-x64.dmg --clobber
+          gh release view v3.1.0 >/dev/null 2>&1 || gh release create v3.1.0 --title "学财助手 Pro v3.1.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest || true
+          gh release upload v3.1.0 desktop/dist/StudyStockApp-macOS-arm64.dmg desktop/dist/StudyStockApp-macOS-x64.dmg --clobber
 
-  build-ios-ipa:
-    name: iOS (Unsigned IPA for TrollStore/AltStore/Sideloadly)
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-      - name: Build web bundle & add Capacitor iOS
+      - name: Add Capacitor iOS & sync
         run: |
-          npm install
-          npm run build
           npm install @capacitor/ios@^6.1.2 --no-save
           npx cap add ios
           npx cap sync ios
+          if [ -f "ios/App/Podfile" ] && [ ! -d "ios/App/App.xcworkspace" ]; then
+            (cd ios/App && pod install)
+          fi
       - name: Compile unsigned iOS .app & package .ipa
         run: |
+          xcodebuild -version
           if [ -d "ios/App/App.xcworkspace" ]; then
-            xcodebuild -workspace ios/App/App.xcworkspace -scheme App -configuration Release -sdk iphoneos CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -derivedDataPath ios/build build
+            xcodebuild -workspace ios/App/App.xcworkspace -scheme App -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -derivedDataPath ios/build build
           else
-            xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -sdk iphoneos CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -derivedDataPath ios/build build
+            xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -derivedDataPath ios/build build
           fi
           mkdir -p ios/Payload
           cp -R ios/build/Build/Products/Release-iphoneos/App.app ios/Payload/App.app
@@ -148,5 +142,5 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release view v3.0.0 >/dev/null 2>&1 || gh release create v3.0.0 --title "学财助手 Pro v3.0.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest
-          gh release upload v3.0.0 StudyStockApp-iOS-unsigned.ipa --clobber
+          gh release view v3.1.0 >/dev/null 2>&1 || gh release create v3.1.0 --title "学财助手 Pro v3.1.0" --notes "全平台自动构建发布（Android / iOS / Windows / Linux / macOS）" --latest || true
+          gh release upload v3.1.0 StudyStockApp-iOS-unsigned.ipa --clobber

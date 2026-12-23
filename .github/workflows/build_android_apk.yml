@@ -1076,11 +1076,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cp android/app/build/outputs/apk/debug/app-debug.apk StudyStockApp-latest.apk
-          if gh release view v3.0.0 >/dev/null 2>&1; then
-            gh release upload v3.0.0 StudyStockApp-latest.apk --clobber
-          else
-            gh release create v3.0.0 StudyStockApp-latest.apk \
-              --title "学财助手 Pro v3.0.0" \
-              --notes "最新自动编译版：支持全局毛玻璃、WakeUp风格周网格课表、现代分级提醒与番茄钟、MusicFree全曲库（B站/5sing/网易/Audius）、四六级/考研真题/柯林斯双解词典与英美双发音。手机点击 StudyStockApp-latest.apk 即可直装，无需解压。" \
-              --latest
+          if ! gh release view v3.1.0 >/dev/null 2>&1; then
+            gh release create v3.1.0 \
+              --title "学财助手 Pro v3.1.0" \
+              --notes "全平台自动编译发布（Android / iOS / Windows / Linux / macOS）：新增 AI 小熊猫多中转 Agent 工作台（支持 CC-Switch/WorkBuddy/OpenAI/Anthropic/Gemini 多模型与多模态识图、App 课表提醒实操、资料库读取分析及高清中文 PDF/Excel 导出），修复 B站音频流 412 问题。" \
+              --latest || true
           fi
+          gh release upload v3.1.0 StudyStockApp-latest.apk --clobber

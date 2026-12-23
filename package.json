@@ -1,7 +1,7 @@
 {
   "name": "study-stock-app",
-  "version": "3.0.0",
-  "description": "全局毛玻璃学财助手 Pro：WakeUp风格课表、现代提醒番茄钟、MusicFree全曲库音乐、四六级考研双解词典、OCR资料库与实时全球股市",
+  "version": "3.1.0",
+  "description": "全局毛玻璃学财助手 Pro：WakeUp风格课表、现代提醒番茄钟、MusicFree全曲库音乐、四六级考研双解词典、AI小熊猫多中转Agent与文档导出、OCR资料库与实时全球股市",
   "scripts": {
     "build": "esbuild src/app.js --bundle --outfile=www/app.js --platform=browser",
     "preview": "node scripts/dev_preview.mjs"

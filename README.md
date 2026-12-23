@@ -1,6 +1,6 @@
-# 📱 学财助手 Pro v3.0 (全平台版)
+# 📱 学财助手 Pro v3.1 (全平台版)
 
-> **全平台学习与生活工作台**：全局流光毛玻璃 · WakeUp 风格周网格课表 · 现代分级提醒与番茄钟 · MusicFree 全曲库音乐（B站/5sing/网易/Audius） · 四六级/考研真题/柯林斯双解词典（英美双发音） · 高精度 OCR · AI 小熊猫桌宠 · 客户端直连全球股市
+> **全平台学习与生活工作台**：全局流光毛玻璃 · WakeUp 风格周网格课表 · 现代分级提醒与番茄钟 · MusicFree 全曲库音乐（B站完整高码率/5sing/网易/Audius） · 四六级/考研真题/柯林斯双解词典（英美双发音） · 高精度 OCR · **AI 小熊猫多中转 Agent 工作台（CC-Switch/WorkBuddy/多协议多模型 + App 实操 + 高清中文 PDF/Excel 导出）** · 客户端直连全球股市
 
 <p align="center">
   <a href="https://github.com/moumouguo975-bit/study-stock-app/releases/latest/download/StudyStockApp-latest.apk"><img src="https://img.shields.io/badge/Android-APK%20%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK" /></a>
@@ -109,7 +109,7 @@ xattr -cr /Applications/StudyStockApp.app && open /Applications/StudyStockApp.ap
 ---
 
 <a id="features"></a>
-## ✨ v3.0 核心功能全景
+## ✨ v3.1 核心功能全景
 
 1. **🎨 全局毛玻璃拟态 & 60fps 跟手交互**：GPU 合成流光背景，顶栏/底栏/卡片/课表/提醒/弹窗全覆盖，浅色/暗黑模式自动适配；手机端与电脑宽屏双套自适应布局。
 2. **📅 WakeUp 风格周网格课表 & 一键导入**：7×12 彩色毛玻璃周网格、自定义节次作息、点空格子排课、点课块编辑换色、左右滑动切周；支持 **OCR 识图导入 / 教务文本粘贴 / WakeUp JSON / ICS 日历导入导出**。
@@ -144,7 +144,8 @@ study-stock-app/
 │   ├── music-pro.js                       # MusicFree全曲库引擎、跨源歌词与播放器
 │   ├── dict-pro.js                        # 四六级/考研/柯林斯双解词典、悬浮查词与生词本
 │   ├── ocr-web.js                         # 免费网页 / 离线 RapidOCR / 远程 Umi-OCR 桥接
-│   └── panda-pet.js                       # 可吸附隐藏 AI 小熊猫桌宠
+│   ├── doc-exporter.js                    # 高清中文 PDF / 标准 Excel (.xlsx) / CSV / Markdown 导出引擎
+│   └── panda-pet.js                       # AI 小熊猫多中转 Agent 工作台（多协议/多模态/工具调用）
 ├── scripts/
 │   ├── dev_preview.mjs                    # 仅监听 127.0.0.1 的本机预览脚本
 │   └── fetch_stocks.py                    # Actions 定时股市与新闻抓取脚本

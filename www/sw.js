@@ -1,4 +1,4 @@
-const CACHE_NAME = 'studyhub-shell-v3';
+const CACHE_NAME = 'studyhub-shell-v3.1';
 const SHELL_FILES = ['./', './index.html', './app.js', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (e) => {
