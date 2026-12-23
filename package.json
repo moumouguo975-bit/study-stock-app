@@ -13,7 +13,8 @@
     "crypto-js": "^4.2.0",
     "dayjs": "^1.11.13",
     "he": "^1.2.0",
-    "qs": "^6.13.0"
+    "qs": "^6.13.0",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@capacitor/cli": "^6.1.2",

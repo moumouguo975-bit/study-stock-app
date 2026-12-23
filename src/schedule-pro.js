@@ -178,6 +178,101 @@ function saveExams() {
 export function getCoursesList() { return courses; }
 export function getExamsList() { return exams; }
 
+// ==================== AI 小熊猫 Agent 可调用的真实课表与提醒操作 API ====================
+export async function agentAddCourse(params = {}) {
+  const pm = getPeriodMap();
+  const name = String(params.name || '').trim();
+  if (!name) throw new Error('缺少课程名称 name');
+  const dayRaw = Number(params.day ?? 1);
+  const day = dayRaw === 7 ? 0 : Math.max(0, Math.min(6, dayRaw));
+  const p1 = Math.max(1, Math.min(12, Number(params.startPeriod || 1)));
+  const p2 = Math.max(p1, Math.min(12, Number(params.endPeriod || Math.min(12, p1 + 1))));
+  const item = {
+    name,
+    day,
+    startPeriod: p1,
+    endPeriod: p2,
+    start: params.start || pm[p1][0],
+    end: params.end || pm[p2][1],
+    room: String(params.room || '').trim(),
+    teacher: String(params.teacher || '').trim(),
+    weekStart: Math.max(1, Number(params.weekStart || 1)),
+    weekEnd: Math.max(1, Number(params.weekEnd || termConfig.totalWeeks || 16)),
+    weekType: ['all', 'odd', 'even', 'custom'].includes(params.weekType) ? params.weekType : 'all',
+    customWeeks: String(params.customWeeks || '').trim(),
+    advance: params.advance !== undefined ? Number(params.advance) : 15,
+    mode: params.mode || 'alarm'
+  };
+  await addCourseItem(item, true);
+  return { ok: true, course: { name: item.name, day: DAYS_LABEL[item.day], period: `第${p1}-${p2}节`, time: `${item.start}-${item.end}`, room: item.room, weeks: formatWeekBadge(item) } };
+}
+
+export async function agentDeleteCourse({ name = '', day = null } = {}) {
+  const kw = String(name || '').trim().toLowerCase();
+  if (!kw) throw new Error('请提供要删除的课程名称');
+  const matched = courses.filter(c => c.name.toLowerCase().includes(kw) && (day === null || day === undefined || Number(c.day) === Number(day === 7 ? 0 : day)));
+  if (!matched.length) return { ok: false, message: `未找到包含「${name}」的课程` };
+  for (const c of matched) await deps.cancelReminder(c.notifId);
+  const ids = new Set(matched.map(c => c.id));
+  courses = courses.filter(c => !ids.has(c.id));
+  saveCourses();
+  return { ok: true, removedCount: matched.length, removed: matched.map(c => `${c.name}(${DAYS_LABEL[c.day]})`) };
+}
+
+export async function agentAddReminder(params = {}) {
+  const name = String(params.name || params.title || '').trim();
+  if (!name) throw new Error('缺少提醒标题 name');
+  let datetime = String(params.datetime || '').trim().replace(' ', 'T');
+  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(datetime)) {
+    const d = new Date(Date.now() + 3600000);
+    datetime = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}T${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+  } else {
+    datetime = datetime.slice(0, 16);
+  }
+  const item = {
+    type: ['考试', '日程', '待办', '闹钟'].includes(params.type) ? params.type : '日程',
+    priority: ['high', 'mid', 'low'].includes(params.priority) ? params.priority : 'mid',
+    name,
+    datetime,
+    room: String(params.room || params.location || '').trim(),
+    repeat: ['once', 'daily', 'weekdays', 'weekly'].includes(params.repeat) ? params.repeat : 'once',
+    advance: params.advance !== undefined ? Number(params.advance) : 30,
+    secondAdvance: params.secondAdvance !== undefined ? Number(params.secondAdvance) : -1,
+    mode: params.mode || 'alarm',
+    note: String(params.note || 'AI 小熊猫创建').trim(),
+    done: false
+  };
+  await addExamOrScheduleItem(item, true);
+  return { ok: true, reminder: { type: item.type, name: item.name, datetime: item.datetime.replace('T', ' '), room: item.room, priority: item.priority, advance: item.advance } };
+}
+
+export async function agentCompleteReminder({ name = '', done = true } = {}) {
+  const kw = String(name || '').trim().toLowerCase();
+  const target = exams.find(e => e.name.toLowerCase().includes(kw));
+  if (!target) return { ok: false, message: `未找到包含「${name}」的提醒/日程` };
+  target.done = !!done;
+  if (target.done) {
+    await deps.cancelReminder(target.notifId);
+    await deps.cancelReminder(target.notifId2);
+  }
+  saveExams();
+  return { ok: true, name: target.name, done: target.done };
+}
+
+export async function agentDeleteReminder({ name = '' } = {}) {
+  const kw = String(name || '').trim().toLowerCase();
+  const matched = exams.filter(e => e.name.toLowerCase().includes(kw));
+  if (!matched.length) return { ok: false, message: `未找到包含「${name}」的提醒/日程` };
+  for (const e of matched) {
+    await deps.cancelReminder(e.notifId);
+    await deps.cancelReminder(e.notifId2);
+  }
+  const ids = new Set(matched.map(e => e.id));
+  exams = exams.filter(e => !ids.has(e.id));
+  saveExams();
+  return { ok: true, removedCount: matched.length, removed: matched.map(e => e.name) };
+}
+
 export function getTodayCoursesSummary() {
   const now = new Date();
   const curWk = getCurrentTermWeek();

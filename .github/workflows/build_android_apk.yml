@@ -454,7 +454,11 @@ jobs:
               import android.Manifest;
               import android.app.Activity;
               import android.content.ClipData;
+              import android.content.ContentValues;
               import android.content.Intent;
+              import android.os.Build;
+              import android.os.Environment;
+              import android.provider.MediaStore;
               import android.content.pm.PackageManager;
               import android.database.Cursor;
               import android.graphics.Bitmap;
@@ -810,6 +814,43 @@ jobs:
                           }
                       } catch (Exception ignored) {}
                       return 0;
+                  }
+
+                  @PluginMethod
+                  public void saveExportFile(PluginCall call) {
+                      String filename = call.getString("filename", "export.pdf");
+                      String base64 = call.getString("base64", "");
+                      String mime = call.getString("mime", "application/octet-stream");
+                      if (base64 == null || base64.isEmpty()) { call.reject("导出内容为空"); return; }
+                      try {
+                          byte[] data = Base64.decode(base64, Base64.DEFAULT);
+                          String savedPath;
+                          if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                              ContentValues values = new ContentValues();
+                              values.put(MediaStore.MediaColumns.DISPLAY_NAME, filename);
+                              values.put(MediaStore.MediaColumns.MIME_TYPE, mime);
+                              values.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/StudyStockApp");
+                              Uri uri = getContext().getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, values);
+                              if (uri == null) throw new Exception("无法创建下载目录文件");
+                              try (java.io.OutputStream out = getContext().getContentResolver().openOutputStream(uri)) {
+                                  if (out == null) throw new Exception("无法打开文件输出流");
+                                  out.write(data);
+                              }
+                              savedPath = "Downloads/StudyStockApp/" + filename;
+                          } else {
+                              File dir = new File(getContext().getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS), "StudyStockApp");
+                              if (!dir.exists()) dir.mkdirs();
+                              File outFile = new File(dir, filename);
+                              try (FileOutputStream fos = new FileOutputStream(outFile)) { fos.write(data); }
+                              savedPath = outFile.getAbsolutePath();
+                          }
+                          JSObject ret = new JSObject();
+                          ret.put("ok", true);
+                          ret.put("path", savedPath);
+                          call.resolve(ret);
+                      } catch (Exception e) {
+                          call.reject("保存导出文件失败: " + e.getMessage());
+                      }
                   }
 
                   @PluginMethod

@@ -3,9 +3,9 @@ import { LocalNotifications } from '@capacitor/local-notifications';
 import { escapeHtml, httpGetJson, httpGetText, safeStorageGet, safeStorageSet, showToast } from './utils.js';
 import { getOcrConfig, saveOcrConfig, fileBlobToBase64, extractTextWithOcr, testOcrEngine } from './ocr-web.js';
 import { initPandaPet, getPandaConfig, setPandaVisible, openPandaConfigModal } from './panda-pet.js';
-import { initSchedulePro, getTodayCoursesSummary, getUpcomingExamSummary, showSmartImportReviewModal } from './schedule-pro.js';
+import { initSchedulePro, getCurrentTermWeek, getCoursesList, getExamsList, getTodayCoursesSummary, getUpcomingExamSummary, showSmartImportReviewModal, agentAddCourse, agentDeleteCourse, agentAddReminder, agentCompleteReminder, agentDeleteReminder } from './schedule-pro.js';
 import { initMusicPro } from './music-pro.js';
-import { initDictPro, wrapTappableEnglishWords } from './dict-pro.js';
+import { initDictPro, wrapTappableEnglishWords, agentLookupAndSaveWord } from './dict-pro.js';
 
 const NativeTools = registerPlugin('NativeTools');
 const DAYS_LABEL = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
@@ -1047,7 +1047,51 @@ document.addEventListener('visibilitychange', () => {
     switchToTranslateTab: () => switchTabByIndex(5, false, true),
     extractTextWithOcr, showOcrErrorModal, triggerWebOcrPick
   });
-  initPandaPet({ getContextSummary: buildPandaContextSummary, showToast, openModal, closeModal });
+  initPandaPet({
+    NativeTools,
+    getContextSummary: buildPandaContextSummary,
+    getScheduleData: () => ({ currentWeek: getCurrentTermWeek(), courses: getCoursesList() }),
+    getRemindersData: () => getExamsList(),
+    getWeatherSummary: () => {
+      const desc = document.getElementById('weatherDesc')?.textContent || '';
+      const temp = document.getElementById('weatherTemp')?.textContent || '';
+      const detail = document.getElementById('weatherDetail')?.textContent || '';
+      return (desc && temp && temp !== '--°C') ? `${desc} ${temp} (${detail})` : '';
+    },
+    getLibraryFiles: () => localFiles,
+    readLibraryFileText: async (nameOrId) => {
+      const kw = String(nameOrId || '').trim().toLowerCase();
+      const f = localFiles.find(x => String(x.id) === String(nameOrId) || x.name.toLowerCase().includes(kw));
+      if (!f) throw new Error(`资料库中未找到「${nameOrId}」`);
+      if (f.textContent !== undefined && f.textContent !== '') return f.textContent;
+      const txt = await extractTextWithOcr(f, { NativeTools, isNative: Capacitor.isNativePlatform(), onProgress: () => {} });
+      if (txt) { f.textContent = txt; saveFilesMeta(); }
+      return txt || '';
+    },
+    saveNoteToLibrary: (title, content) => {
+      const safeT = String(title || 'AI整理笔记').trim();
+      const body = String(content || '');
+      const rec = {
+        id: Date.now() + Math.random(),
+        name: safeT.endsWith('.txt') || safeT.endsWith('.md') ? safeT : `${safeT}.md`,
+        format: 'MD',
+        size: new Blob([body]).size,
+        category: 'text',
+        textContent: body,
+        createdAt: Date.now()
+      };
+      localFiles.unshift(rec);
+      saveFilesMeta();
+      return { ok: true, id: rec.id, name: rec.name };
+    },
+    agentAddCourse,
+    agentDeleteCourse,
+    agentAddReminder,
+    agentCompleteReminder,
+    agentDeleteReminder,
+    agentLookupAndSaveWord,
+    showToast, openModal, closeModal
+  });
 
   applyAppearance();
   updateNavIndicatorPosition(0);

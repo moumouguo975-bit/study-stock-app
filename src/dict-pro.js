@@ -579,6 +579,26 @@ export async function openQuickDictPopover(word) {
   };
 }
 
+export async function agentLookupAndSaveWord({ word = '', saveToWordbook = false } = {}) {
+  const w = String(word || '').trim();
+  if (!w) throw new Error('缺少单词 word');
+  const rich = await fetchRichDictionary(w, 'en');
+  let saved = false;
+  if (saveToWordbook && !isInWordbook(w)) {
+    saved = toggleWordbookEntry(rich);
+  }
+  return {
+    word: w,
+    ukPhone: rich.ukPhone,
+    usPhone: rich.usPhone,
+    examTags: rich.examTags,
+    meanings: rich.meanings.slice(0, 4),
+    pastExamSent: rich.pastExamSents[0] || null,
+    phrases: rich.phrases.slice(0, 4),
+    savedToWordbook: saved || isInWordbook(w)
+  };
+}
+
 export function closeQuickDictPopover() {
   document.getElementById('quickDictBackdrop')?.classList.remove('open');
 }

@@ -30,6 +30,15 @@ const server = http.createServer(async (req, res) => {
         res.end('Invalid target URL');
         return;
       }
+      if (req.method === 'OPTIONS') {
+        res.writeHead(204, {
+          'Access-Control-Allow-Origin': '*',
+          'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS',
+          'Access-Control-Allow-Headers': '*'
+        });
+        res.end();
+        return;
+      }
       const fwdHeaders = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
       };
@@ -38,8 +47,23 @@ const server = http.createServer(async (req, res) => {
         try { Object.assign(fwdHeaders, JSON.parse(rawH)); } catch {}
       }
       if (req.headers.range) fwdHeaders.Range = req.headers.range;
+      if (req.headers['content-type'] && !fwdHeaders['Content-Type']) {
+        fwdHeaders['Content-Type'] = req.headers['content-type'];
+      }
 
-      const upstream = await fetch(target, { headers: fwdHeaders, signal: AbortSignal.timeout(12000) });
+      let reqBody;
+      if (req.method !== 'GET' && req.method !== 'HEAD') {
+        const bodyChunks = [];
+        for await (const ch of req) bodyChunks.push(ch);
+        reqBody = Buffer.concat(bodyChunks);
+      }
+
+      const upstream = await fetch(target, {
+        method: req.method,
+        headers: fwdHeaders,
+        body: reqBody,
+        signal: AbortSignal.timeout(60000)
+      });
       const outHeaders = {
         'Access-Control-Allow-Origin': '*',
         'Content-Type': upstream.headers.get('content-type') || 'application/octet-stream'
